@@ -1,0 +1,42 @@
+{
+  "scenarioSetVersion": 1,
+  "scenarios": 20,
+  "runsPerScenario": 10,
+  "generator": {
+    "solvablePctOfAllRuns": 63.5,
+    "abstainedPct": 36.5,
+    "validationFailedPct": 0,
+    "solvablePctOfAttempted": 100,
+    "prohibitedViolations": 0,
+    "meanNovelty": 0.601
+  },
+  "baseline": {
+    "solvablePctOfAllRuns": 15.5,
+    "producedPct": 80,
+    "prohibitedViolations": 15,
+    "meanNovelty": 0.906
+  },
+  "failureCases": [
+    {
+      "scenario": "scn02",
+      "kind": "dense",
+      "reason": "no_route",
+      "available": null,
+      "requested": 4
+    },
+    {
+      "scenario": "scn06",
+      "kind": "dense",
+      "reason": "no_route",
+      "available": null,
+      "requested": 4
+    },
+    {
+      "scenario": "scn10",
+      "kind": "medium",
+      "reason": "no_route",
+      "available": null,
+      "requested": 4
+    }
+  ]
+}

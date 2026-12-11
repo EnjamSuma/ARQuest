@@ -1,0 +1,17 @@
+.dart_tool/
+build/
+.idea/
+*.iml
+.flutter-plugins*
+.packages
+pubspec.lock
+node_modules/
+functions/node_modules/
+.firebase/
+firebase-debug.log
+ui-debug.log
+# Secrets: never commit
+**/google-services.json
+**/GoogleService-Info.plist
+serviceAccount*.json
+.env

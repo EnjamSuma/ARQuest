@@ -1,0 +1,7114 @@
+{
+ "version": 1,
+ "scenarios": [
+  {
+   "id": "scn01",
+   "kind": "dense",
+   "templateId": "landmark_trail",
+   "difficulty": 1,
+   "clueCount": 3,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s0_p0",
+     "name": "POI 0-0",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74660390272837,
+     "lng": -84.38051573492027
+    },
+    {
+     "id": "s0_p1",
+     "name": "POI 0-1",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74967863258035,
+     "lng": -84.38343482431598
+    },
+    {
+     "id": "s0_p2",
+     "name": "POI 0-2",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75416181887656,
+     "lng": -84.3862946346884
+    },
+    {
+     "id": "s0_p3",
+     "name": "POI 0-3",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.753634546932936,
+     "lng": -84.38311686106643
+    },
+    {
+     "id": "s0_p4",
+     "name": "POI 0-4",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.7545386567697,
+     "lng": -84.39161495038195
+    },
+    {
+     "id": "s0_p5",
+     "name": "POI 0-5",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74827181698863,
+     "lng": -84.38270657204569
+    },
+    {
+     "id": "s0_p6",
+     "name": "POI 0-6",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74991211536042,
+     "lng": -84.39948332956281
+    },
+    {
+     "id": "s0_p7",
+     "name": "POI 0-7",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74754851420356,
+     "lng": -84.38055506677281
+    },
+    {
+     "id": "s0_p8",
+     "name": "POI 0-8",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75372970891786,
+     "lng": -84.39119068110934
+    },
+    {
+     "id": "s0_p9",
+     "name": "POI 0-9",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.749836669717716,
+     "lng": -84.39480834560264
+    },
+    {
+     "id": "s0_p10",
+     "name": "POI 0-10",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74466785267891,
+     "lng": -84.39846297444404
+    },
+    {
+     "id": "s0_p11",
+     "name": "POI 0-11",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75074196080807,
+     "lng": -84.38809281725982
+    },
+    {
+     "id": "s0_p12",
+     "name": "POI 0-12",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74762624824255,
+     "lng": -84.3772932863596
+    },
+    {
+     "id": "s0_p13",
+     "name": "POI 0-13",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74110884695956,
+     "lng": -84.39491456380534
+    },
+    {
+     "id": "s0_p14",
+     "name": "POI 0-14",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74157021935623,
+     "lng": -84.38581120347992
+    },
+    {
+     "id": "s0_p15",
+     "name": "POI 0-15",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74131559005253,
+     "lng": -84.39279768701995
+    },
+    {
+     "id": "s0_p16",
+     "name": "POI 0-16",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.755017725414014,
+     "lng": -84.38740187840833
+    },
+    {
+     "id": "s0_p17",
+     "name": "POI 0-17",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75764165389775,
+     "lng": -84.39313792467496
+    },
+    {
+     "id": "s0_p18",
+     "name": "POI 0-18",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74316133660939,
+     "lng": -84.39238024999453
+    },
+    {
+     "id": "s0_p19",
+     "name": "POI 0-19",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.758322714638446,
+     "lng": -84.3868759608972
+    },
+    {
+     "id": "s0_p20",
+     "name": "POI 0-20",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74993576398975,
+     "lng": -84.3768775601116
+    },
+    {
+     "id": "s0_p21",
+     "name": "POI 0-21",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.750171636864984,
+     "lng": -84.38888125951485
+    },
+    {
+     "id": "s0_p22",
+     "name": "POI 0-22",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.757680362634275,
+     "lng": -84.3863076900601
+    },
+    {
+     "id": "s0_p23",
+     "name": "POI 0-23",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.742385122582874,
+     "lng": -84.38602645422357
+    },
+    {
+     "id": "s0_p24",
+     "name": "POI 0-24",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.756751926160135,
+     "lng": -84.39348127676932
+    },
+    {
+     "id": "s0_p25",
+     "name": "POI 0-25",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74591713361168,
+     "lng": -84.38792457699493
+    },
+    {
+     "id": "s0_p26",
+     "name": "POI 0-26",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74696015987873,
+     "lng": -84.38293023677076
+    },
+    {
+     "id": "s0_p27",
+     "name": "POI 0-27",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.7455115658844,
+     "lng": -84.39113736830797
+    },
+    {
+     "id": "s0_p28",
+     "name": "POI 0-28",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75399539628194,
+     "lng": -84.38153135562868
+    },
+    {
+     "id": "s0_p29",
+     "name": "POI 0-29",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.749612635291925,
+     "lng": -84.38269127054951
+    },
+    {
+     "id": "s0_p30",
+     "name": "POI 0-30",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74276934035089,
+     "lng": -84.37956911248236
+    },
+    {
+     "id": "s0_p31",
+     "name": "POI 0-31",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.754096328094015,
+     "lng": -84.39172655669695
+    },
+    {
+     "id": "s0_p32",
+     "name": "POI 0-32",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74339264437714,
+     "lng": -84.3802336498363
+    },
+    {
+     "id": "s0_p33",
+     "name": "POI 0-33",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75344346445667,
+     "lng": -84.38607136243867
+    },
+    {
+     "id": "s0_p34",
+     "name": "POI 0-34",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.750460108546314,
+     "lng": -84.39205764460988
+    },
+    {
+     "id": "s0_p35",
+     "name": "POI 0-35",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.750676603481246,
+     "lng": -84.383583123009
+    },
+    {
+     "id": "s0_p36",
+     "name": "POI 0-36",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.748444335238446,
+     "lng": -84.38453896323183
+    },
+    {
+     "id": "s0_p37",
+     "name": "POI 0-37",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.756505653586686,
+     "lng": -84.38843359506251
+    },
+    {
+     "id": "s0_p38",
+     "name": "POI 0-38",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.745299739549516,
+     "lng": -84.39588889414448
+    },
+    {
+     "id": "s0_p39",
+     "name": "POI 0-39",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74547644140529,
+     "lng": -84.39426400135996
+    },
+    {
+     "id": "s0_p40",
+     "name": "POI 0-40",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.743926768681135,
+     "lng": -84.38479507401321
+    },
+    {
+     "id": "s0_p41",
+     "name": "POI 0-41",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74671068723436,
+     "lng": -84.38397151062249
+    },
+    {
+     "id": "s0_p42",
+     "name": "POI 0-42",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75219319698152,
+     "lng": -84.38091051533085
+    },
+    {
+     "id": "s0_p43",
+     "name": "POI 0-43",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.746112687453085,
+     "lng": -84.39715480529146
+    },
+    {
+     "id": "s0_p44",
+     "name": "POI 0-44",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.7522041945375,
+     "lng": -84.39199739310591
+    },
+    {
+     "id": "s0_p45",
+     "name": "POI 0-45",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.753029577405904,
+     "lng": -84.37924278904556
+    },
+    {
+     "id": "s0_p46",
+     "name": "POI 0-46",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.73987412320507,
+     "lng": -84.39241630087531
+    },
+    {
+     "id": "s0_p47",
+     "name": "POI 0-47",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74271940927885,
+     "lng": -84.38450065592738
+    },
+    {
+     "id": "s0_p48",
+     "name": "POI 0-48",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75198169059686,
+     "lng": -84.37829252776754
+    },
+    {
+     "id": "s0_p49",
+     "name": "POI 0-49",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.747300672675586,
+     "lng": -84.38487605246326
+    },
+    {
+     "id": "s0_p50",
+     "name": "POI 0-50",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74859956094512,
+     "lng": -84.38674324145234
+    },
+    {
+     "id": "s0_p51",
+     "name": "POI 0-51",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.754987491417374,
+     "lng": -84.38520276614354
+    },
+    {
+     "id": "s0_p52",
+     "name": "POI 0-52",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.7543076128858,
+     "lng": -84.3844195935441
+    },
+    {
+     "id": "s0_p53",
+     "name": "POI 0-53",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74237103162585,
+     "lng": -84.39042960545088
+    },
+    {
+     "id": "s0_p54",
+     "name": "POI 0-54",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74321561640442,
+     "lng": -84.38530857616465
+    },
+    {
+     "id": "s0_p55",
+     "name": "POI 0-55",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.752214847151734,
+     "lng": -84.39787768158324
+    },
+    {
+     "id": "s0_p56",
+     "name": "POI 0-56",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74826105230543,
+     "lng": -84.39818347312789
+    },
+    {
+     "id": "s0_p57",
+     "name": "POI 0-57",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.740763267754524,
+     "lng": -84.38824093658407
+    },
+    {
+     "id": "s0_p58",
+     "name": "POI 0-58",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.741973745181944,
+     "lng": -84.38841590426397
+    },
+    {
+     "id": "s0_p59",
+     "name": "POI 0-59",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75692931787176,
+     "lng": -84.39110552821982
+    },
+    {
+     "id": "s0_p60",
+     "name": "POI 0-60",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.755328101483144,
+     "lng": -84.39485957696859
+    },
+    {
+     "id": "s0_p61",
+     "name": "POI 0-61",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75252684860243,
+     "lng": -84.38029332041206
+    },
+    {
+     "id": "s0_p62",
+     "name": "POI 0-62",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.752806989815845,
+     "lng": -84.39581728177107
+    },
+    {
+     "id": "s0_p63",
+     "name": "POI 0-63",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74837429059462,
+     "lng": -84.37664078153882
+    },
+    {
+     "id": "s0_p64",
+     "name": "POI 0-64",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74688616580218,
+     "lng": -84.3844765223303
+    },
+    {
+     "id": "s0_p65",
+     "name": "POI 0-65",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74453301886279,
+     "lng": -84.3785088321446
+    },
+    {
+     "id": "s0_p66",
+     "name": "POI 0-66",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75025291756366,
+     "lng": -84.39893845681934
+    },
+    {
+     "id": "s0_p67",
+     "name": "POI 0-67",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.7471799535266,
+     "lng": -84.38800730539677
+    },
+    {
+     "id": "s0_p68",
+     "name": "POI 0-68",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74408295805771,
+     "lng": -84.39442072088673
+    },
+    {
+     "id": "s0_p69",
+     "name": "POI 0-69",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74389369912988,
+     "lng": -84.38450265416711
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn02",
+   "kind": "dense",
+   "templateId": "sign_hunt",
+   "difficulty": 2,
+   "clueCount": 4,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s1_p0",
+     "name": "POI 1-0",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.73966389048776,
+     "lng": -84.38836465392745
+    },
+    {
+     "id": "s1_p1",
+     "name": "POI 1-1",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75840226488682,
+     "lng": -84.38568261982373
+    },
+    {
+     "id": "s1_p2",
+     "name": "POI 1-2",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.752574103202946,
+     "lng": -84.38442475221667
+    },
+    {
+     "id": "s1_p3",
+     "name": "POI 1-3",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7546495073605,
+     "lng": -84.38236451451654
+    },
+    {
+     "id": "s1_p4",
+     "name": "POI 1-4",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74385314529217,
+     "lng": -84.39198090591862
+    },
+    {
+     "id": "s1_p5",
+     "name": "POI 1-5",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.741390760532525,
+     "lng": -84.3881524002728
+    },
+    {
+     "id": "s1_p6",
+     "name": "POI 1-6",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74398238664364,
+     "lng": -84.3837774873534
+    },
+    {
+     "id": "s1_p7",
+     "name": "POI 1-7",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74453808774686,
+     "lng": -84.38309350461459
+    },
+    {
+     "id": "s1_p8",
+     "name": "POI 1-8",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74408470883826,
+     "lng": -84.38069185191158
+    },
+    {
+     "id": "s1_p9",
+     "name": "POI 1-9",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74175395294841,
+     "lng": -84.38856986549892
+    },
+    {
+     "id": "s1_p10",
+     "name": "POI 1-10",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.7433466447624,
+     "lng": -84.39745670498397
+    },
+    {
+     "id": "s1_p11",
+     "name": "POI 1-11",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74443590592409,
+     "lng": -84.39562351910044
+    },
+    {
+     "id": "s1_p12",
+     "name": "POI 1-12",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75423077147309,
+     "lng": -84.39287721463714
+    },
+    {
+     "id": "s1_p13",
+     "name": "POI 1-13",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.749808958565346,
+     "lng": -84.39127001366357
+    },
+    {
+     "id": "s1_p14",
+     "name": "POI 1-14",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75338600878264,
+     "lng": -84.39668763471012
+    },
+    {
+     "id": "s1_p15",
+     "name": "POI 1-15",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74974947638349,
+     "lng": -84.38270490489501
+    },
+    {
+     "id": "s1_p16",
+     "name": "POI 1-16",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74755896327225,
+     "lng": -84.3767346138196
+    },
+    {
+     "id": "s1_p17",
+     "name": "POI 1-17",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75513970755494,
+     "lng": -84.3853845129303
+    },
+    {
+     "id": "s1_p18",
+     "name": "POI 1-18",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74334034262332,
+     "lng": -84.38473019919819
+    },
+    {
+     "id": "s1_p19",
+     "name": "POI 1-19",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.742715867540035,
+     "lng": -84.38360571215728
+    },
+    {
+     "id": "s1_p20",
+     "name": "POI 1-20",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7524847179705,
+     "lng": -84.39455661267138
+    },
+    {
+     "id": "s1_p21",
+     "name": "POI 1-21",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.753112837778815,
+     "lng": -84.3891383012971
+    },
+    {
+     "id": "s1_p22",
+     "name": "POI 1-22",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74119953604871,
+     "lng": -84.38723372494172
+    },
+    {
+     "id": "s1_p23",
+     "name": "POI 1-23",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74927923165965,
+     "lng": -84.39805648303954
+    },
+    {
+     "id": "s1_p24",
+     "name": "POI 1-24",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74213001675138,
+     "lng": -84.37948431432774
+    },
+    {
+     "id": "s1_p25",
+     "name": "POI 1-25",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.745646113605105,
+     "lng": -84.39015504820857
+    },
+    {
+     "id": "s1_p26",
+     "name": "POI 1-26",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74658527134498,
+     "lng": -84.39788687953902
+    },
+    {
+     "id": "s1_p27",
+     "name": "POI 1-27",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74359229615799,
+     "lng": -84.38422835517069
+    },
+    {
+     "id": "s1_p28",
+     "name": "POI 1-28",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75614790604222,
+     "lng": -84.38215602355868
+    },
+    {
+     "id": "s1_p29",
+     "name": "POI 1-29",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74710919772036,
+     "lng": -84.3772629786148
+    },
+    {
+     "id": "s1_p30",
+     "name": "POI 1-30",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74954384908074,
+     "lng": -84.38469909645869
+    },
+    {
+     "id": "s1_p31",
+     "name": "POI 1-31",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75590138161396,
+     "lng": -84.38073908259474
+    },
+    {
+     "id": "s1_p32",
+     "name": "POI 1-32",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74706081528894,
+     "lng": -84.38605956197235
+    },
+    {
+     "id": "s1_p33",
+     "name": "POI 1-33",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74719413422632,
+     "lng": -84.39794857517079
+    },
+    {
+     "id": "s1_p34",
+     "name": "POI 1-34",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74649074479995,
+     "lng": -84.37651177520232
+    },
+    {
+     "id": "s1_p35",
+     "name": "POI 1-35",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75732280773871,
+     "lng": -84.39056007988573
+    },
+    {
+     "id": "s1_p36",
+     "name": "POI 1-36",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74108685731088,
+     "lng": -84.38255728647833
+    },
+    {
+     "id": "s1_p37",
+     "name": "POI 1-37",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.740676732838736,
+     "lng": -84.39308993879442
+    },
+    {
+     "id": "s1_p38",
+     "name": "POI 1-38",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75502599865962,
+     "lng": -84.39418123476712
+    },
+    {
+     "id": "s1_p39",
+     "name": "POI 1-39",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74229316843602,
+     "lng": -84.3801880367037
+    },
+    {
+     "id": "s1_p40",
+     "name": "POI 1-40",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75315891063938,
+     "lng": -84.38264071810347
+    },
+    {
+     "id": "s1_p41",
+     "name": "POI 1-41",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.748782984025055,
+     "lng": -84.38912969431384
+    },
+    {
+     "id": "s1_p42",
+     "name": "POI 1-42",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75709201676694,
+     "lng": -84.39281347538962
+    },
+    {
+     "id": "s1_p43",
+     "name": "POI 1-43",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74857878833148,
+     "lng": -84.39529260743677
+    },
+    {
+     "id": "s1_p44",
+     "name": "POI 1-44",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.754278545542135,
+     "lng": -84.39047201351825
+    },
+    {
+     "id": "s1_p45",
+     "name": "POI 1-45",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.746875266384514,
+     "lng": -84.38107921081995
+    },
+    {
+     "id": "s1_p46",
+     "name": "POI 1-46",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74705640939492,
+     "lng": -84.3818774111706
+    },
+    {
+     "id": "s1_p47",
+     "name": "POI 1-47",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74629449806425,
+     "lng": -84.37758286899492
+    },
+    {
+     "id": "s1_p48",
+     "name": "POI 1-48",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74209111538188,
+     "lng": -84.38692463100767
+    },
+    {
+     "id": "s1_p49",
+     "name": "POI 1-49",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74930974692769,
+     "lng": -84.38026524535667
+    },
+    {
+     "id": "s1_p50",
+     "name": "POI 1-50",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.744861967306534,
+     "lng": -84.3823379035502
+    },
+    {
+     "id": "s1_p51",
+     "name": "POI 1-51",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.741939729506576,
+     "lng": -84.39355376406331
+    },
+    {
+     "id": "s1_p52",
+     "name": "POI 1-52",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.753231565454406,
+     "lng": -84.38099050273642
+    },
+    {
+     "id": "s1_p53",
+     "name": "POI 1-53",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75161201413124,
+     "lng": -84.38907237878398
+    },
+    {
+     "id": "s1_p54",
+     "name": "POI 1-54",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.7524240912224,
+     "lng": -84.39126428830424
+    },
+    {
+     "id": "s1_p55",
+     "name": "POI 1-55",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74833251159253,
+     "lng": -84.39918347200074
+    },
+    {
+     "id": "s1_p56",
+     "name": "POI 1-56",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.743672969164,
+     "lng": -84.39658002233499
+    },
+    {
+     "id": "s1_p57",
+     "name": "POI 1-57",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.741144939919174,
+     "lng": -84.38409927420135
+    },
+    {
+     "id": "s1_p58",
+     "name": "POI 1-58",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74119493077491,
+     "lng": -84.384793308608
+    },
+    {
+     "id": "s1_p59",
+     "name": "POI 1-59",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75712235192442,
+     "lng": -84.39114094575325
+    },
+    {
+     "id": "s1_p60",
+     "name": "POI 1-60",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74694081071595,
+     "lng": -84.39785725461235
+    },
+    {
+     "id": "s1_p61",
+     "name": "POI 1-61",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75104716295619,
+     "lng": -84.37925917086172
+    },
+    {
+     "id": "s1_p62",
+     "name": "POI 1-62",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74622424030227,
+     "lng": -84.39450135169139
+    },
+    {
+     "id": "s1_p63",
+     "name": "POI 1-63",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.7541101297503,
+     "lng": -84.38533023685325
+    },
+    {
+     "id": "s1_p64",
+     "name": "POI 1-64",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74623158087261,
+     "lng": -84.3965092479863
+    },
+    {
+     "id": "s1_p65",
+     "name": "POI 1-65",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.747229825290454,
+     "lng": -84.37651181943077
+    },
+    {
+     "id": "s1_p66",
+     "name": "POI 1-66",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74818728669907,
+     "lng": -84.39950667400473
+    },
+    {
+     "id": "s1_p67",
+     "name": "POI 1-67",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.743750745019945,
+     "lng": -84.38794269226754
+    },
+    {
+     "id": "s1_p68",
+     "name": "POI 1-68",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.757947868153906,
+     "lng": -84.39126204120988
+    },
+    {
+     "id": "s1_p69",
+     "name": "POI 1-69",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.73973062488246,
+     "lng": -84.38491029837351
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn03",
+   "kind": "dense",
+   "templateId": "photo_and_find",
+   "difficulty": 3,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s2_p0",
+     "name": "POI 2-0",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74796787895985,
+     "lng": -84.381432232094
+    },
+    {
+     "id": "s2_p1",
+     "name": "POI 2-1",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.739474390016625,
+     "lng": -84.38802057135047
+    },
+    {
+     "id": "s2_p2",
+     "name": "POI 2-2",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74652552949155,
+     "lng": -84.38988683026753
+    },
+    {
+     "id": "s2_p3",
+     "name": "POI 2-3",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75525714887005,
+     "lng": -84.37916279360458
+    },
+    {
+     "id": "s2_p4",
+     "name": "POI 2-4",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.7523326057318,
+     "lng": -84.38225721770021
+    },
+    {
+     "id": "s2_p5",
+     "name": "POI 2-5",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75351455311118,
+     "lng": -84.38646346706844
+    },
+    {
+     "id": "s2_p6",
+     "name": "POI 2-6",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75333768252945,
+     "lng": -84.38240316307375
+    },
+    {
+     "id": "s2_p7",
+     "name": "POI 2-7",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.757212362053465,
+     "lng": -84.38515147384665
+    },
+    {
+     "id": "s2_p8",
+     "name": "POI 2-8",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74286471420542,
+     "lng": -84.3816057900518
+    },
+    {
+     "id": "s2_p9",
+     "name": "POI 2-9",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75213011124484,
+     "lng": -84.37675554796841
+    },
+    {
+     "id": "s2_p10",
+     "name": "POI 2-10",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75200924241407,
+     "lng": -84.37930188164077
+    },
+    {
+     "id": "s2_p11",
+     "name": "POI 2-11",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.744826752546516,
+     "lng": -84.39098116136469
+    },
+    {
+     "id": "s2_p12",
+     "name": "POI 2-12",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74520189218111,
+     "lng": -84.39243529676173
+    },
+    {
+     "id": "s2_p13",
+     "name": "POI 2-13",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74788704518884,
+     "lng": -84.37798716820228
+    },
+    {
+     "id": "s2_p14",
+     "name": "POI 2-14",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.745987466164536,
+     "lng": -84.39421169790332
+    },
+    {
+     "id": "s2_p15",
+     "name": "POI 2-15",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.7519833583005,
+     "lng": -84.39035455542505
+    },
+    {
+     "id": "s2_p16",
+     "name": "POI 2-16",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7563556124443,
+     "lng": -84.38390174940376
+    },
+    {
+     "id": "s2_p17",
+     "name": "POI 2-17",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.741235261276934,
+     "lng": -84.3835701036698
+    },
+    {
+     "id": "s2_p18",
+     "name": "POI 2-18",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74414913875614,
+     "lng": -84.38033899681712
+    },
+    {
+     "id": "s2_p19",
+     "name": "POI 2-19",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74744121786887,
+     "lng": -84.38555851072886
+    },
+    {
+     "id": "s2_p20",
+     "name": "POI 2-20",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74142250031253,
+     "lng": -84.39540587509292
+    },
+    {
+     "id": "s2_p21",
+     "name": "POI 2-21",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74483503634774,
+     "lng": -84.38095745242524
+    },
+    {
+     "id": "s2_p22",
+     "name": "POI 2-22",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74126978703976,
+     "lng": -84.39446828234917
+    },
+    {
+     "id": "s2_p23",
+     "name": "POI 2-23",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.758680396739834,
+     "lng": -84.3863847855562
+    },
+    {
+     "id": "s2_p24",
+     "name": "POI 2-24",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.750804427891794,
+     "lng": -84.3770653197822
+    },
+    {
+     "id": "s2_p25",
+     "name": "POI 2-25",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74839447012381,
+     "lng": -84.37645563131592
+    },
+    {
+     "id": "s2_p26",
+     "name": "POI 2-26",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75379441959081,
+     "lng": -84.39102435962884
+    },
+    {
+     "id": "s2_p27",
+     "name": "POI 2-27",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75446520314717,
+     "lng": -84.39755163722242
+    },
+    {
+     "id": "s2_p28",
+     "name": "POI 2-28",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74631007379078,
+     "lng": -84.38562905359983
+    },
+    {
+     "id": "s2_p29",
+     "name": "POI 2-29",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.756973469228754,
+     "lng": -84.38170102644645
+    },
+    {
+     "id": "s2_p30",
+     "name": "POI 2-30",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74965934970741,
+     "lng": -84.39285164920912
+    },
+    {
+     "id": "s2_p31",
+     "name": "POI 2-31",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74959651435151,
+     "lng": -84.385965795465
+    },
+    {
+     "id": "s2_p32",
+     "name": "POI 2-32",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74719681770041,
+     "lng": -84.38641159769315
+    },
+    {
+     "id": "s2_p33",
+     "name": "POI 2-33",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74591541794583,
+     "lng": -84.38557551144997
+    },
+    {
+     "id": "s2_p34",
+     "name": "POI 2-34",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.750901199795784,
+     "lng": -84.39728459972633
+    },
+    {
+     "id": "s2_p35",
+     "name": "POI 2-35",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74947449941843,
+     "lng": -84.38720034482992
+    },
+    {
+     "id": "s2_p36",
+     "name": "POI 2-36",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.749105633624794,
+     "lng": -84.39525625016236
+    },
+    {
+     "id": "s2_p37",
+     "name": "POI 2-37",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75754654019006,
+     "lng": -84.39180311714767
+    },
+    {
+     "id": "s2_p38",
+     "name": "POI 2-38",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75107925293513,
+     "lng": -84.39468337068611
+    },
+    {
+     "id": "s2_p39",
+     "name": "POI 2-39",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.744701434199484,
+     "lng": -84.39133088516142
+    },
+    {
+     "id": "s2_p40",
+     "name": "POI 2-40",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7528200805918,
+     "lng": -84.37717664813432
+    },
+    {
+     "id": "s2_p41",
+     "name": "POI 2-41",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.7567273909763,
+     "lng": -84.39333820709814
+    },
+    {
+     "id": "s2_p42",
+     "name": "POI 2-42",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7490765707992,
+     "lng": -84.38596466203788
+    },
+    {
+     "id": "s2_p43",
+     "name": "POI 2-43",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75241708157322,
+     "lng": -84.38962394085327
+    },
+    {
+     "id": "s2_p44",
+     "name": "POI 2-44",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.747744003723454,
+     "lng": -84.3939995752631
+    },
+    {
+     "id": "s2_p45",
+     "name": "POI 2-45",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74200468994985,
+     "lng": -84.38999222388001
+    },
+    {
+     "id": "s2_p46",
+     "name": "POI 2-46",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.748342675364846,
+     "lng": -84.39480363251137
+    },
+    {
+     "id": "s2_p47",
+     "name": "POI 2-47",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75046687103105,
+     "lng": -84.38398903311769
+    },
+    {
+     "id": "s2_p48",
+     "name": "POI 2-48",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75737435282849,
+     "lng": -84.3883535230101
+    },
+    {
+     "id": "s2_p49",
+     "name": "POI 2-49",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74453607434177,
+     "lng": -84.38927957324934
+    },
+    {
+     "id": "s2_p50",
+     "name": "POI 2-50",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.756055553498044,
+     "lng": -84.39299341349073
+    },
+    {
+     "id": "s2_p51",
+     "name": "POI 2-51",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.756758166382205,
+     "lng": -84.39282800580636
+    },
+    {
+     "id": "s2_p52",
+     "name": "POI 2-52",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.740574980930816,
+     "lng": -84.38851486718731
+    },
+    {
+     "id": "s2_p53",
+     "name": "POI 2-53",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.748820159167046,
+     "lng": -84.39724659303077
+    },
+    {
+     "id": "s2_p54",
+     "name": "POI 2-54",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75733533011614,
+     "lng": -84.38911721697896
+    },
+    {
+     "id": "s2_p55",
+     "name": "POI 2-55",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75701462577874,
+     "lng": -84.39289246938424
+    },
+    {
+     "id": "s2_p56",
+     "name": "POI 2-56",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75047637358424,
+     "lng": -84.382249469094
+    },
+    {
+     "id": "s2_p57",
+     "name": "POI 2-57",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74634839094757,
+     "lng": -84.38030754331473
+    },
+    {
+     "id": "s2_p58",
+     "name": "POI 2-58",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.7410219619167,
+     "lng": -84.38149136486153
+    },
+    {
+     "id": "s2_p59",
+     "name": "POI 2-59",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75597319718106,
+     "lng": -84.38726417693606
+    },
+    {
+     "id": "s2_p60",
+     "name": "POI 2-60",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75689304060642,
+     "lng": -84.38352276802577
+    },
+    {
+     "id": "s2_p61",
+     "name": "POI 2-61",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.743520847144076,
+     "lng": -84.3962275905737
+    },
+    {
+     "id": "s2_p62",
+     "name": "POI 2-62",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.740874637486016,
+     "lng": -84.38923052320715
+    },
+    {
+     "id": "s2_p63",
+     "name": "POI 2-63",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75152399185076,
+     "lng": -84.39264274541596
+    },
+    {
+     "id": "s2_p64",
+     "name": "POI 2-64",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74303204992622,
+     "lng": -84.38223242090136
+    },
+    {
+     "id": "s2_p65",
+     "name": "POI 2-65",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75151691330046,
+     "lng": -84.37957095754243
+    },
+    {
+     "id": "s2_p66",
+     "name": "POI 2-66",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74392943553063,
+     "lng": -84.39303419545772
+    },
+    {
+     "id": "s2_p67",
+     "name": "POI 2-67",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74258271149929,
+     "lng": -84.38389724587978
+    },
+    {
+     "id": "s2_p68",
+     "name": "POI 2-68",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.754505121793585,
+     "lng": -84.3962579303737
+    },
+    {
+     "id": "s2_p69",
+     "name": "POI 2-69",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.753834508189215,
+     "lng": -84.38754312907093
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn04",
+   "kind": "dense",
+   "templateId": "mixed",
+   "difficulty": 4,
+   "clueCount": 6,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s3_p0",
+     "name": "POI 3-0",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74949431975526,
+     "lng": -84.37820225779807
+    },
+    {
+     "id": "s3_p1",
+     "name": "POI 3-1",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.743474034514165,
+     "lng": -84.39751209347853
+    },
+    {
+     "id": "s3_p2",
+     "name": "POI 3-2",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75625911915088,
+     "lng": -84.38958179771087
+    },
+    {
+     "id": "s3_p3",
+     "name": "POI 3-3",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74801329314628,
+     "lng": -84.39640563357652
+    },
+    {
+     "id": "s3_p4",
+     "name": "POI 3-4",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75291079583098,
+     "lng": -84.38125802557194
+    },
+    {
+     "id": "s3_p5",
+     "name": "POI 3-5",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.747714912852075,
+     "lng": -84.3894569310506
+    },
+    {
+     "id": "s3_p6",
+     "name": "POI 3-6",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74038036569918,
+     "lng": -84.38718885307104
+    },
+    {
+     "id": "s3_p7",
+     "name": "POI 3-7",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75267903438137,
+     "lng": -84.37747346885604
+    },
+    {
+     "id": "s3_p8",
+     "name": "POI 3-8",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.752054406430005,
+     "lng": -84.38036233711583
+    },
+    {
+     "id": "s3_p9",
+     "name": "POI 3-9",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75430493131323,
+     "lng": -84.39256164315674
+    },
+    {
+     "id": "s3_p10",
+     "name": "POI 3-10",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74875644779169,
+     "lng": -84.39450123866838
+    },
+    {
+     "id": "s3_p11",
+     "name": "POI 3-11",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74558694987639,
+     "lng": -84.38023424979315
+    },
+    {
+     "id": "s3_p12",
+     "name": "POI 3-12",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74965630185368,
+     "lng": -84.37705911885449
+    },
+    {
+     "id": "s3_p13",
+     "name": "POI 3-13",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.757472121826126,
+     "lng": -84.38904287988281
+    },
+    {
+     "id": "s3_p14",
+     "name": "POI 3-14",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75660732943677,
+     "lng": -84.38129530576974
+    },
+    {
+     "id": "s3_p15",
+     "name": "POI 3-15",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75185561571039,
+     "lng": -84.38532775826413
+    },
+    {
+     "id": "s3_p16",
+     "name": "POI 3-16",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.751298690091815,
+     "lng": -84.37945002194749
+    },
+    {
+     "id": "s3_p17",
+     "name": "POI 3-17",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75216144224692,
+     "lng": -84.38397784391121
+    },
+    {
+     "id": "s3_p18",
+     "name": "POI 3-18",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75276900130093,
+     "lng": -84.39000961042031
+    },
+    {
+     "id": "s3_p19",
+     "name": "POI 3-19",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.755970195290544,
+     "lng": -84.39583024296562
+    },
+    {
+     "id": "s3_p20",
+     "name": "POI 3-20",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75501694465271,
+     "lng": -84.38617408042643
+    },
+    {
+     "id": "s3_p21",
+     "name": "POI 3-21",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74853757321769,
+     "lng": -84.38203235750399
+    },
+    {
+     "id": "s3_p22",
+     "name": "POI 3-22",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.743609337824786,
+     "lng": -84.37965802195464
+    },
+    {
+     "id": "s3_p23",
+     "name": "POI 3-23",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75395144011293,
+     "lng": -84.39592641334666
+    },
+    {
+     "id": "s3_p24",
+     "name": "POI 3-24",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74248315537011,
+     "lng": -84.3833310244715
+    },
+    {
+     "id": "s3_p25",
+     "name": "POI 3-25",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74943698657809,
+     "lng": -84.37673478961882
+    },
+    {
+     "id": "s3_p26",
+     "name": "POI 3-26",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.7419499672885,
+     "lng": -84.38934637013051
+    },
+    {
+     "id": "s3_p27",
+     "name": "POI 3-27",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75197067793365,
+     "lng": -84.38943741380518
+    },
+    {
+     "id": "s3_p28",
+     "name": "POI 3-28",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74684377165356,
+     "lng": -84.39920340937283
+    },
+    {
+     "id": "s3_p29",
+     "name": "POI 3-29",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74947328230122,
+     "lng": -84.37846293125855
+    },
+    {
+     "id": "s3_p30",
+     "name": "POI 3-30",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75051216428778,
+     "lng": -84.39438742061219
+    },
+    {
+     "id": "s3_p31",
+     "name": "POI 3-31",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75835450197964,
+     "lng": -84.38876487090613
+    },
+    {
+     "id": "s3_p32",
+     "name": "POI 3-32",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74117684358118,
+     "lng": -84.38718041738368
+    },
+    {
+     "id": "s3_p33",
+     "name": "POI 3-33",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75377861797182,
+     "lng": -84.39805151282218
+    },
+    {
+     "id": "s3_p34",
+     "name": "POI 3-34",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74215738394674,
+     "lng": -84.3881063837511
+    },
+    {
+     "id": "s3_p35",
+     "name": "POI 3-35",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.752904485790765,
+     "lng": -84.3859663831948
+    },
+    {
+     "id": "s3_p36",
+     "name": "POI 3-36",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75392812833898,
+     "lng": -84.39799267052632
+    },
+    {
+     "id": "s3_p37",
+     "name": "POI 3-37",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.745102192219775,
+     "lng": -84.3932545519104
+    },
+    {
+     "id": "s3_p38",
+     "name": "POI 3-38",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74288865657133,
+     "lng": -84.39454643134897
+    },
+    {
+     "id": "s3_p39",
+     "name": "POI 3-39",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74521820094728,
+     "lng": -84.38393243346643
+    },
+    {
+     "id": "s3_p40",
+     "name": "POI 3-40",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.7465574929545,
+     "lng": -84.39587828869583
+    },
+    {
+     "id": "s3_p41",
+     "name": "POI 3-41",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.753086051236494,
+     "lng": -84.37791598953304
+    },
+    {
+     "id": "s3_p42",
+     "name": "POI 3-42",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.747521756337775,
+     "lng": -84.39532021154625
+    },
+    {
+     "id": "s3_p43",
+     "name": "POI 3-43",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75612081354348,
+     "lng": -84.39263170023352
+    },
+    {
+     "id": "s3_p44",
+     "name": "POI 3-44",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.7495644600139,
+     "lng": -84.39276567173998
+    },
+    {
+     "id": "s3_p45",
+     "name": "POI 3-45",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.746486521022454,
+     "lng": -84.39799038524797
+    },
+    {
+     "id": "s3_p46",
+     "name": "POI 3-46",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75097513908999,
+     "lng": -84.37936222886509
+    },
+    {
+     "id": "s3_p47",
+     "name": "POI 3-47",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.742617953633186,
+     "lng": -84.39535398872562
+    },
+    {
+     "id": "s3_p48",
+     "name": "POI 3-48",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.7531702537023,
+     "lng": -84.3859476153256
+    },
+    {
+     "id": "s3_p49",
+     "name": "POI 3-49",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74480912772957,
+     "lng": -84.37847242321459
+    },
+    {
+     "id": "s3_p50",
+     "name": "POI 3-50",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74791639683228,
+     "lng": -84.38454183760012
+    },
+    {
+     "id": "s3_p51",
+     "name": "POI 3-51",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75261253350095,
+     "lng": -84.39113511391551
+    },
+    {
+     "id": "s3_p52",
+     "name": "POI 3-52",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.749297386667635,
+     "lng": -84.38580780301558
+    },
+    {
+     "id": "s3_p53",
+     "name": "POI 3-53",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74368355128204,
+     "lng": -84.38765436958123
+    },
+    {
+     "id": "s3_p54",
+     "name": "POI 3-54",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75100373092052,
+     "lng": -84.3867873517236
+    },
+    {
+     "id": "s3_p55",
+     "name": "POI 3-55",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.753424622064834,
+     "lng": -84.38190831866795
+    },
+    {
+     "id": "s3_p56",
+     "name": "POI 3-56",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.743125670849714,
+     "lng": -84.38077095775229
+    },
+    {
+     "id": "s3_p57",
+     "name": "POI 3-57",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.745577571146384,
+     "lng": -84.38696443235658
+    },
+    {
+     "id": "s3_p58",
+     "name": "POI 3-58",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75542362791198,
+     "lng": -84.38496009892009
+    },
+    {
+     "id": "s3_p59",
+     "name": "POI 3-59",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.744734750528,
+     "lng": -84.38070957604917
+    },
+    {
+     "id": "s3_p60",
+     "name": "POI 3-60",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.747235986650914,
+     "lng": -84.39889897053207
+    },
+    {
+     "id": "s3_p61",
+     "name": "POI 3-61",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74664941770361,
+     "lng": -84.37752466527184
+    },
+    {
+     "id": "s3_p62",
+     "name": "POI 3-62",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75424632323761,
+     "lng": -84.37971089102525
+    },
+    {
+     "id": "s3_p63",
+     "name": "POI 3-63",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74879616571396,
+     "lng": -84.39281298447642
+    },
+    {
+     "id": "s3_p64",
+     "name": "POI 3-64",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.750499468156775,
+     "lng": -84.39415545768536
+    },
+    {
+     "id": "s3_p65",
+     "name": "POI 3-65",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.747291435607906,
+     "lng": -84.39068261732535
+    },
+    {
+     "id": "s3_p66",
+     "name": "POI 3-66",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75192198627819,
+     "lng": -84.38680802151092
+    },
+    {
+     "id": "s3_p67",
+     "name": "POI 3-67",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74832102621275,
+     "lng": -84.39296208136572
+    },
+    {
+     "id": "s3_p68",
+     "name": "POI 3-68",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75603489757194,
+     "lng": -84.37995424161909
+    },
+    {
+     "id": "s3_p69",
+     "name": "POI 3-69",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.743289621906634,
+     "lng": -84.39123793641946
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn05",
+   "kind": "dense",
+   "templateId": "landmark_trail",
+   "difficulty": 5,
+   "clueCount": 3,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s4_p0",
+     "name": "POI 4-0",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.758365958959985,
+     "lng": -84.39000527882132
+    },
+    {
+     "id": "s4_p1",
+     "name": "POI 4-1",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74748829720887,
+     "lng": -84.39934636993351
+    },
+    {
+     "id": "s4_p2",
+     "name": "POI 4-2",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74987819807589,
+     "lng": -84.37694744842378
+    },
+    {
+     "id": "s4_p3",
+     "name": "POI 4-3",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75237559904271,
+     "lng": -84.39212182951876
+    },
+    {
+     "id": "s4_p4",
+     "name": "POI 4-4",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.749042735569596,
+     "lng": -84.38548291299183
+    },
+    {
+     "id": "s4_p5",
+     "name": "POI 4-5",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75627679193661,
+     "lng": -84.38794409493303
+    },
+    {
+     "id": "s4_p6",
+     "name": "POI 4-6",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.7528983435546,
+     "lng": -84.38873459367392
+    },
+    {
+     "id": "s4_p7",
+     "name": "POI 4-7",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74042273703151,
+     "lng": -84.39265658690785
+    },
+    {
+     "id": "s4_p8",
+     "name": "POI 4-8",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.747546092202406,
+     "lng": -84.39406015764693
+    },
+    {
+     "id": "s4_p9",
+     "name": "POI 4-9",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.744462187972864,
+     "lng": -84.38670383694125
+    },
+    {
+     "id": "s4_p10",
+     "name": "POI 4-10",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74933552246722,
+     "lng": -84.39586235216004
+    },
+    {
+     "id": "s4_p11",
+     "name": "POI 4-11",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.748869245264466,
+     "lng": -84.39149558761096
+    },
+    {
+     "id": "s4_p12",
+     "name": "POI 4-12",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.747733393699384,
+     "lng": -84.39176131929592
+    },
+    {
+     "id": "s4_p13",
+     "name": "POI 4-13",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75413336847711,
+     "lng": -84.38601292753633
+    },
+    {
+     "id": "s4_p14",
+     "name": "POI 4-14",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.747863598218935,
+     "lng": -84.39390237028735
+    },
+    {
+     "id": "s4_p15",
+     "name": "POI 4-15",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.740268329775134,
+     "lng": -84.3896316052049
+    },
+    {
+     "id": "s4_p16",
+     "name": "POI 4-16",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74451680649923,
+     "lng": -84.38735144877279
+    },
+    {
+     "id": "s4_p17",
+     "name": "POI 4-17",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75267238528845,
+     "lng": -84.39408645830623
+    },
+    {
+     "id": "s4_p18",
+     "name": "POI 4-18",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74606351523407,
+     "lng": -84.38396753647298
+    },
+    {
+     "id": "s4_p19",
+     "name": "POI 4-19",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.754273315927655,
+     "lng": -84.38861084587944
+    },
+    {
+     "id": "s4_p20",
+     "name": "POI 4-20",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.749928945948255,
+     "lng": -84.39960746014688
+    },
+    {
+     "id": "s4_p21",
+     "name": "POI 4-21",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74213285657447,
+     "lng": -84.39256541027667
+    },
+    {
+     "id": "s4_p22",
+     "name": "POI 4-22",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.742528414805285,
+     "lng": -84.38860117101373
+    },
+    {
+     "id": "s4_p23",
+     "name": "POI 4-23",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.756996785433216,
+     "lng": -84.38206709187749
+    },
+    {
+     "id": "s4_p24",
+     "name": "POI 4-24",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.753251369719095,
+     "lng": -84.39590200169913
+    },
+    {
+     "id": "s4_p25",
+     "name": "POI 4-25",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74003669004577,
+     "lng": -84.38453753909997
+    },
+    {
+     "id": "s4_p26",
+     "name": "POI 4-26",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.754685946140285,
+     "lng": -84.37933681153696
+    },
+    {
+     "id": "s4_p27",
+     "name": "POI 4-27",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75074739466463,
+     "lng": -84.3781342646929
+    },
+    {
+     "id": "s4_p28",
+     "name": "POI 4-28",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75422258269408,
+     "lng": -84.3814643374316
+    },
+    {
+     "id": "s4_p29",
+     "name": "POI 4-29",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74698579925639,
+     "lng": -84.39327497717025
+    },
+    {
+     "id": "s4_p30",
+     "name": "POI 4-30",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75678628293783,
+     "lng": -84.39279584100356
+    },
+    {
+     "id": "s4_p31",
+     "name": "POI 4-31",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75116588119942,
+     "lng": -84.39693008254362
+    },
+    {
+     "id": "s4_p32",
+     "name": "POI 4-32",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.73923933296732,
+     "lng": -84.38973586635795
+    },
+    {
+     "id": "s4_p33",
+     "name": "POI 4-33",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.743839731035315,
+     "lng": -84.38893902519334
+    },
+    {
+     "id": "s4_p34",
+     "name": "POI 4-34",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.748056909983035,
+     "lng": -84.39464617571701
+    },
+    {
+     "id": "s4_p35",
+     "name": "POI 4-35",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75457739705273,
+     "lng": -84.38565447677246
+    },
+    {
+     "id": "s4_p36",
+     "name": "POI 4-36",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75736547447318,
+     "lng": -84.38712613355317
+    },
+    {
+     "id": "s4_p37",
+     "name": "POI 4-37",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75570940796314,
+     "lng": -84.3963651195009
+    },
+    {
+     "id": "s4_p38",
+     "name": "POI 4-38",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75231450505444,
+     "lng": -84.38706583666915
+    },
+    {
+     "id": "s4_p39",
+     "name": "POI 4-39",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.747578976441034,
+     "lng": -84.3834523621642
+    },
+    {
+     "id": "s4_p40",
+     "name": "POI 4-40",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75451590014897,
+     "lng": -84.38423425120882
+    },
+    {
+     "id": "s4_p41",
+     "name": "POI 4-41",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.753117373864825,
+     "lng": -84.39527537918029
+    },
+    {
+     "id": "s4_p42",
+     "name": "POI 4-42",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75519136092445,
+     "lng": -84.38929384058325
+    },
+    {
+     "id": "s4_p43",
+     "name": "POI 4-43",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74395788669502,
+     "lng": -84.38249812968311
+    },
+    {
+     "id": "s4_p44",
+     "name": "POI 4-44",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75432348259615,
+     "lng": -84.37922407956297
+    },
+    {
+     "id": "s4_p45",
+     "name": "POI 4-45",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.750098393829575,
+     "lng": -84.38277052941415
+    },
+    {
+     "id": "s4_p46",
+     "name": "POI 4-46",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74442460663304,
+     "lng": -84.38230704692486
+    },
+    {
+     "id": "s4_p47",
+     "name": "POI 4-47",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.755729852017225,
+     "lng": -84.38798561917334
+    },
+    {
+     "id": "s4_p48",
+     "name": "POI 4-48",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74499446396775,
+     "lng": -84.38918315944964
+    },
+    {
+     "id": "s4_p49",
+     "name": "POI 4-49",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74255796149018,
+     "lng": -84.39192650613045
+    },
+    {
+     "id": "s4_p50",
+     "name": "POI 4-50",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74525596607887,
+     "lng": -84.38378195491255
+    },
+    {
+     "id": "s4_p51",
+     "name": "POI 4-51",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74285532734854,
+     "lng": -84.383386064565
+    },
+    {
+     "id": "s4_p52",
+     "name": "POI 4-52",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74676911889325,
+     "lng": -84.38848281795384
+    },
+    {
+     "id": "s4_p53",
+     "name": "POI 4-53",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75749473587707,
+     "lng": -84.38986282682016
+    },
+    {
+     "id": "s4_p54",
+     "name": "POI 4-54",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74980462075727,
+     "lng": -84.38554321083613
+    },
+    {
+     "id": "s4_p55",
+     "name": "POI 4-55",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.7455744087255,
+     "lng": -84.38209854315346
+    },
+    {
+     "id": "s4_p56",
+     "name": "POI 4-56",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75532542024861,
+     "lng": -84.37898635964143
+    },
+    {
+     "id": "s4_p57",
+     "name": "POI 4-57",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75600574413006,
+     "lng": -84.3844288339885
+    },
+    {
+     "id": "s4_p58",
+     "name": "POI 4-58",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74472498340023,
+     "lng": -84.38475634178673
+    },
+    {
+     "id": "s4_p59",
+     "name": "POI 4-59",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.751658305959154,
+     "lng": -84.38447055152886
+    },
+    {
+     "id": "s4_p60",
+     "name": "POI 4-60",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75539364106594,
+     "lng": -84.37948217958699
+    },
+    {
+     "id": "s4_p61",
+     "name": "POI 4-61",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74735075815977,
+     "lng": -84.39619293601076
+    },
+    {
+     "id": "s4_p62",
+     "name": "POI 4-62",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75372361294329,
+     "lng": -84.3867472252041
+    },
+    {
+     "id": "s4_p63",
+     "name": "POI 4-63",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.748614047227065,
+     "lng": -84.38343615591343
+    },
+    {
+     "id": "s4_p64",
+     "name": "POI 4-64",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.745286712676794,
+     "lng": -84.37766517158866
+    },
+    {
+     "id": "s4_p65",
+     "name": "POI 4-65",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75106738477222,
+     "lng": -84.39517151616131
+    },
+    {
+     "id": "s4_p66",
+     "name": "POI 4-66",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74463983709562,
+     "lng": -84.39558972172848
+    },
+    {
+     "id": "s4_p67",
+     "name": "POI 4-67",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74119377289022,
+     "lng": -84.38988186592324
+    },
+    {
+     "id": "s4_p68",
+     "name": "POI 4-68",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74266109629741,
+     "lng": -84.39579285706051
+    },
+    {
+     "id": "s4_p69",
+     "name": "POI 4-69",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74857924474385,
+     "lng": -84.3765522505886
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn06",
+   "kind": "dense",
+   "templateId": "sign_hunt",
+   "difficulty": 1,
+   "clueCount": 4,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s5_p0",
+     "name": "POI 5-0",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75140401133162,
+     "lng": -84.38289699367508
+    },
+    {
+     "id": "s5_p1",
+     "name": "POI 5-1",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74860855272955,
+     "lng": -84.38604103733614
+    },
+    {
+     "id": "s5_p2",
+     "name": "POI 5-2",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74388165294045,
+     "lng": -84.3882884361012
+    },
+    {
+     "id": "s5_p3",
+     "name": "POI 5-3",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75423521046489,
+     "lng": -84.39328144944344
+    },
+    {
+     "id": "s5_p4",
+     "name": "POI 5-4",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.751763251819405,
+     "lng": -84.39148187535082
+    },
+    {
+     "id": "s5_p5",
+     "name": "POI 5-5",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75407047933259,
+     "lng": -84.3816296089673
+    },
+    {
+     "id": "s5_p6",
+     "name": "POI 5-6",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.757593326414465,
+     "lng": -84.38231640871139
+    },
+    {
+     "id": "s5_p7",
+     "name": "POI 5-7",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.745137560360625,
+     "lng": -84.39482247487736
+    },
+    {
+     "id": "s5_p8",
+     "name": "POI 5-8",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.753713487066285,
+     "lng": -84.38301254181366
+    },
+    {
+     "id": "s5_p9",
+     "name": "POI 5-9",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.744135003381786,
+     "lng": -84.38325513956843
+    },
+    {
+     "id": "s5_p10",
+     "name": "POI 5-10",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75569270019002,
+     "lng": -84.39460301607893
+    },
+    {
+     "id": "s5_p11",
+     "name": "POI 5-11",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74052829304537,
+     "lng": -84.38871038495961
+    },
+    {
+     "id": "s5_p12",
+     "name": "POI 5-12",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.748635301208964,
+     "lng": -84.39240009282267
+    },
+    {
+     "id": "s5_p13",
+     "name": "POI 5-13",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75265991835369,
+     "lng": -84.3832352516462
+    },
+    {
+     "id": "s5_p14",
+     "name": "POI 5-14",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7494529763616,
+     "lng": -84.3807488121496
+    },
+    {
+     "id": "s5_p15",
+     "name": "POI 5-15",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.754889754654265,
+     "lng": -84.39197991433907
+    },
+    {
+     "id": "s5_p16",
+     "name": "POI 5-16",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74442993359872,
+     "lng": -84.39767788391592
+    },
+    {
+     "id": "s5_p17",
+     "name": "POI 5-17",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74230474802518,
+     "lng": -84.38891198311875
+    },
+    {
+     "id": "s5_p18",
+     "name": "POI 5-18",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.750450594401364,
+     "lng": -84.3969265939082
+    },
+    {
+     "id": "s5_p19",
+     "name": "POI 5-19",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75439648743929,
+     "lng": -84.38357424723189
+    },
+    {
+     "id": "s5_p20",
+     "name": "POI 5-20",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75215642798321,
+     "lng": -84.38612296884551
+    },
+    {
+     "id": "s5_p21",
+     "name": "POI 5-21",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.7518335040565,
+     "lng": -84.38018132702123
+    },
+    {
+     "id": "s5_p22",
+     "name": "POI 5-22",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.749885543593216,
+     "lng": -84.38177688085719
+    },
+    {
+     "id": "s5_p23",
+     "name": "POI 5-23",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.749282710897916,
+     "lng": -84.39280939522499
+    },
+    {
+     "id": "s5_p24",
+     "name": "POI 5-24",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.752837869516135,
+     "lng": -84.38790737782351
+    },
+    {
+     "id": "s5_p25",
+     "name": "POI 5-25",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75184507329008,
+     "lng": -84.39841409310364
+    },
+    {
+     "id": "s5_p26",
+     "name": "POI 5-26",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74620648370555,
+     "lng": -84.38534403042237
+    },
+    {
+     "id": "s5_p27",
+     "name": "POI 5-27",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74722363513757,
+     "lng": -84.38615402118872
+    },
+    {
+     "id": "s5_p28",
+     "name": "POI 5-28",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75214478294551,
+     "lng": -84.37997239217482
+    },
+    {
+     "id": "s5_p29",
+     "name": "POI 5-29",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.7528004237065,
+     "lng": -84.3819413522136
+    },
+    {
+     "id": "s5_p30",
+     "name": "POI 5-30",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75241778589432,
+     "lng": -84.38388430664916
+    },
+    {
+     "id": "s5_p31",
+     "name": "POI 5-31",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.744384939902744,
+     "lng": -84.38785891824732
+    },
+    {
+     "id": "s5_p32",
+     "name": "POI 5-32",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.749344207714245,
+     "lng": -84.39571043016694
+    },
+    {
+     "id": "s5_p33",
+     "name": "POI 5-33",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.749435705555015,
+     "lng": -84.39950584207952
+    },
+    {
+     "id": "s5_p34",
+     "name": "POI 5-34",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75408909396671,
+     "lng": -84.39264985123872
+    },
+    {
+     "id": "s5_p35",
+     "name": "POI 5-35",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75307856741329,
+     "lng": -84.39833459627363
+    },
+    {
+     "id": "s5_p36",
+     "name": "POI 5-36",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74586486699448,
+     "lng": -84.39574802757099
+    },
+    {
+     "id": "s5_p37",
+     "name": "POI 5-37",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.757433835193176,
+     "lng": -84.39072376543064
+    },
+    {
+     "id": "s5_p38",
+     "name": "POI 5-38",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74963488840984,
+     "lng": -84.39709002133473
+    },
+    {
+     "id": "s5_p39",
+     "name": "POI 5-39",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75200018667315,
+     "lng": -84.38636263181779
+    },
+    {
+     "id": "s5_p40",
+     "name": "POI 5-40",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.748937334900205,
+     "lng": -84.39818359398238
+    },
+    {
+     "id": "s5_p41",
+     "name": "POI 5-41",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74531823958339,
+     "lng": -84.38903430910757
+    },
+    {
+     "id": "s5_p42",
+     "name": "POI 5-42",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74558930783419,
+     "lng": -84.38515313085877
+    },
+    {
+     "id": "s5_p43",
+     "name": "POI 5-43",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.755926325773885,
+     "lng": -84.38751125608958
+    },
+    {
+     "id": "s5_p44",
+     "name": "POI 5-44",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.743668244185066,
+     "lng": -84.38818299333033
+    },
+    {
+     "id": "s5_p45",
+     "name": "POI 5-45",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.7467117968395,
+     "lng": -84.39763850640901
+    },
+    {
+     "id": "s5_p46",
+     "name": "POI 5-46",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74818867389015,
+     "lng": -84.38098755675425
+    },
+    {
+     "id": "s5_p47",
+     "name": "POI 5-47",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.7553036813288,
+     "lng": -84.39054823560193
+    },
+    {
+     "id": "s5_p48",
+     "name": "POI 5-48",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74732652205286,
+     "lng": -84.38962319758099
+    },
+    {
+     "id": "s5_p49",
+     "name": "POI 5-49",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74580719860389,
+     "lng": -84.38926398681275
+    },
+    {
+     "id": "s5_p50",
+     "name": "POI 5-50",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.756220668824696,
+     "lng": -84.38224840750549
+    },
+    {
+     "id": "s5_p51",
+     "name": "POI 5-51",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75035237925892,
+     "lng": -84.39523047100482
+    },
+    {
+     "id": "s5_p52",
+     "name": "POI 5-52",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7431252903241,
+     "lng": -84.37851574508862
+    },
+    {
+     "id": "s5_p53",
+     "name": "POI 5-53",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.754643808641134,
+     "lng": -84.37866054094884
+    },
+    {
+     "id": "s5_p54",
+     "name": "POI 5-54",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75699056402566,
+     "lng": -84.39077917590946
+    },
+    {
+     "id": "s5_p55",
+     "name": "POI 5-55",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74960027898973,
+     "lng": -84.38338580133073
+    },
+    {
+     "id": "s5_p56",
+     "name": "POI 5-56",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.758733363342415,
+     "lng": -84.38932962436596
+    },
+    {
+     "id": "s5_p57",
+     "name": "POI 5-57",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.741992654892194,
+     "lng": -84.38128980909984
+    },
+    {
+     "id": "s5_p58",
+     "name": "POI 5-58",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74850656960681,
+     "lng": -84.38557384196385
+    },
+    {
+     "id": "s5_p59",
+     "name": "POI 5-59",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74030276702763,
+     "lng": -84.38767953586715
+    },
+    {
+     "id": "s5_p60",
+     "name": "POI 5-60",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75161052569508,
+     "lng": -84.39217053131337
+    },
+    {
+     "id": "s5_p61",
+     "name": "POI 5-61",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75198631181893,
+     "lng": -84.38490500224233
+    },
+    {
+     "id": "s5_p62",
+     "name": "POI 5-62",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74964290965681,
+     "lng": -84.3763797733149
+    },
+    {
+     "id": "s5_p63",
+     "name": "POI 5-63",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74701088670483,
+     "lng": -84.39814634912021
+    },
+    {
+     "id": "s5_p64",
+     "name": "POI 5-64",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74916388509173,
+     "lng": -84.39573770803122
+    },
+    {
+     "id": "s5_p65",
+     "name": "POI 5-65",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.747167906792185,
+     "lng": -84.38703615650834
+    },
+    {
+     "id": "s5_p66",
+     "name": "POI 5-66",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74822263029458,
+     "lng": -84.39882282347997
+    },
+    {
+     "id": "s5_p67",
+     "name": "POI 5-67",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75083692962534,
+     "lng": -84.39325981077776
+    },
+    {
+     "id": "s5_p68",
+     "name": "POI 5-68",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75184438384535,
+     "lng": -84.37903203973747
+    },
+    {
+     "id": "s5_p69",
+     "name": "POI 5-69",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75074200047834,
+     "lng": -84.38163395782257
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn07",
+   "kind": "medium",
+   "templateId": "photo_and_find",
+   "difficulty": 2,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s6_p0",
+     "name": "POI 6-0",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75198510488352,
+     "lng": -84.39046741444601
+    },
+    {
+     "id": "s6_p1",
+     "name": "POI 6-1",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.749003778594464,
+     "lng": -84.37914147495282
+    },
+    {
+     "id": "s6_p2",
+     "name": "POI 6-2",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75206006268617,
+     "lng": -84.38159842706176
+    },
+    {
+     "id": "s6_p3",
+     "name": "POI 6-3",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.742921915285756,
+     "lng": -84.39231738732687
+    },
+    {
+     "id": "s6_p4",
+     "name": "POI 6-4",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74508510085577,
+     "lng": -84.380379232523
+    },
+    {
+     "id": "s6_p5",
+     "name": "POI 6-5",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.746883104754936,
+     "lng": -84.39205114869327
+    },
+    {
+     "id": "s6_p6",
+     "name": "POI 6-6",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74927877501755,
+     "lng": -84.39175089442818
+    },
+    {
+     "id": "s6_p7",
+     "name": "POI 6-7",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74318634521784,
+     "lng": -84.39232935249463
+    },
+    {
+     "id": "s6_p8",
+     "name": "POI 6-8",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74730672753975,
+     "lng": -84.37983775624764
+    },
+    {
+     "id": "s6_p9",
+     "name": "POI 6-9",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74604644515157,
+     "lng": -84.3904628366111
+    },
+    {
+     "id": "s6_p10",
+     "name": "POI 6-10",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74746525227922,
+     "lng": -84.38942878747484
+    },
+    {
+     "id": "s6_p11",
+     "name": "POI 6-11",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.750832896705305,
+     "lng": -84.39216361654044
+    },
+    {
+     "id": "s6_p12",
+     "name": "POI 6-12",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74432426821456,
+     "lng": -84.38180176375462
+    },
+    {
+     "id": "s6_p13",
+     "name": "POI 6-13",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75053485637267,
+     "lng": -84.38995572115766
+    },
+    {
+     "id": "s6_p14",
+     "name": "POI 6-14",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75201530882992,
+     "lng": -84.38283533754102
+    },
+    {
+     "id": "s6_p15",
+     "name": "POI 6-15",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.746269719952494,
+     "lng": -84.38197077231915
+    },
+    {
+     "id": "s6_p16",
+     "name": "POI 6-16",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75057682385721,
+     "lng": -84.39082318458887
+    },
+    {
+     "id": "s6_p17",
+     "name": "POI 6-17",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.752290488195676,
+     "lng": -84.39237490176686
+    },
+    {
+     "id": "s6_p18",
+     "name": "POI 6-18",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74427488147314,
+     "lng": -84.39001424286789
+    },
+    {
+     "id": "s6_p19",
+     "name": "POI 6-19",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74786084731505,
+     "lng": -84.3934199677086
+    },
+    {
+     "id": "s6_p20",
+     "name": "POI 6-20",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75313517298577,
+     "lng": -84.39580024481496
+    },
+    {
+     "id": "s6_p21",
+     "name": "POI 6-21",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.748365041622996,
+     "lng": -84.38662101643912
+    },
+    {
+     "id": "s6_p22",
+     "name": "POI 6-22",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.742657781116,
+     "lng": -84.3847899372138
+    },
+    {
+     "id": "s6_p23",
+     "name": "POI 6-23",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74270399532157,
+     "lng": -84.38903874695903
+    },
+    {
+     "id": "s6_p24",
+     "name": "POI 6-24",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.741766454907676,
+     "lng": -84.39107412654262
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn08",
+   "kind": "medium",
+   "templateId": "mixed",
+   "difficulty": 3,
+   "clueCount": 6,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s7_p0",
+     "name": "POI 7-0",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.743882607781934,
+     "lng": -84.38534825100501
+    },
+    {
+     "id": "s7_p1",
+     "name": "POI 7-1",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74940759058502,
+     "lng": -84.39708219482424
+    },
+    {
+     "id": "s7_p2",
+     "name": "POI 7-2",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.7534808406906,
+     "lng": -84.38814698896658
+    },
+    {
+     "id": "s7_p3",
+     "name": "POI 7-3",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.742088618365464,
+     "lng": -84.38443954694918
+    },
+    {
+     "id": "s7_p4",
+     "name": "POI 7-4",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74533627311149,
+     "lng": -84.39103396022135
+    },
+    {
+     "id": "s7_p5",
+     "name": "POI 7-5",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.748793582909144,
+     "lng": -84.38715848440282
+    },
+    {
+     "id": "s7_p6",
+     "name": "POI 7-6",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75567028458406,
+     "lng": -84.3838142516461
+    },
+    {
+     "id": "s7_p7",
+     "name": "POI 7-7",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.7513736214789,
+     "lng": -84.39324846292392
+    },
+    {
+     "id": "s7_p8",
+     "name": "POI 7-8",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74252181429978,
+     "lng": -84.3907844740192
+    },
+    {
+     "id": "s7_p9",
+     "name": "POI 7-9",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75512102090062,
+     "lng": -84.39389346727718
+    },
+    {
+     "id": "s7_p10",
+     "name": "POI 7-10",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.750025238195434,
+     "lng": -84.39254708813296
+    },
+    {
+     "id": "s7_p11",
+     "name": "POI 7-11",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.747789868053715,
+     "lng": -84.39248059086196
+    },
+    {
+     "id": "s7_p12",
+     "name": "POI 7-12",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75055615192982,
+     "lng": -84.38265994560322
+    },
+    {
+     "id": "s7_p13",
+     "name": "POI 7-13",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.7483375867305,
+     "lng": -84.39690459635463
+    },
+    {
+     "id": "s7_p14",
+     "name": "POI 7-14",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.752470091735276,
+     "lng": -84.38117699548955
+    },
+    {
+     "id": "s7_p15",
+     "name": "POI 7-15",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.744387763530526,
+     "lng": -84.38786337099009
+    },
+    {
+     "id": "s7_p16",
+     "name": "POI 7-16",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74900162326529,
+     "lng": -84.37871666234973
+    },
+    {
+     "id": "s7_p17",
+     "name": "POI 7-17",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.745629079192604,
+     "lng": -84.3961686045162
+    },
+    {
+     "id": "s7_p18",
+     "name": "POI 7-18",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74417156770994,
+     "lng": -84.38103264978145
+    },
+    {
+     "id": "s7_p19",
+     "name": "POI 7-19",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75119955129409,
+     "lng": -84.39214256547561
+    },
+    {
+     "id": "s7_p20",
+     "name": "POI 7-20",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75188693266021,
+     "lng": -84.384537514487
+    },
+    {
+     "id": "s7_p21",
+     "name": "POI 7-21",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74779996633996,
+     "lng": -84.3817416110648
+    },
+    {
+     "id": "s7_p22",
+     "name": "POI 7-22",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74269184085072,
+     "lng": -84.39246547560442
+    },
+    {
+     "id": "s7_p23",
+     "name": "POI 7-23",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.752367555353366,
+     "lng": -84.38712961206603
+    },
+    {
+     "id": "s7_p24",
+     "name": "POI 7-24",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74991967019363,
+     "lng": -84.39730574753378
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn09",
+   "kind": "medium",
+   "templateId": "landmark_trail",
+   "difficulty": 4,
+   "clueCount": 3,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s8_p0",
+     "name": "POI 8-0",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75577489972375,
+     "lng": -84.38363616895047
+    },
+    {
+     "id": "s8_p1",
+     "name": "POI 8-1",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74348210983878,
+     "lng": -84.38189277106288
+    },
+    {
+     "id": "s8_p2",
+     "name": "POI 8-2",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75084103714211,
+     "lng": -84.393524495953
+    },
+    {
+     "id": "s8_p3",
+     "name": "POI 8-3",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75201414466231,
+     "lng": -84.39098766577794
+    },
+    {
+     "id": "s8_p4",
+     "name": "POI 8-4",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74489764317748,
+     "lng": -84.39158692184802
+    },
+    {
+     "id": "s8_p5",
+     "name": "POI 8-5",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.746389825598584,
+     "lng": -84.39524715550841
+    },
+    {
+     "id": "s8_p6",
+     "name": "POI 8-6",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75246033895313,
+     "lng": -84.38352631330304
+    },
+    {
+     "id": "s8_p7",
+     "name": "POI 8-7",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74142587231536,
+     "lng": -84.38730803230432
+    },
+    {
+     "id": "s8_p8",
+     "name": "POI 8-8",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.747244251628516,
+     "lng": -84.37961949737124
+    },
+    {
+     "id": "s8_p9",
+     "name": "POI 8-9",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74373171320395,
+     "lng": -84.38728141367872
+    },
+    {
+     "id": "s8_p10",
+     "name": "POI 8-10",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75378229094474,
+     "lng": -84.39432058530947
+    },
+    {
+     "id": "s8_p11",
+     "name": "POI 8-11",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74352078199652,
+     "lng": -84.38638814296365
+    },
+    {
+     "id": "s8_p12",
+     "name": "POI 8-12",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75122670977558,
+     "lng": -84.38559591182657
+    },
+    {
+     "id": "s8_p13",
+     "name": "POI 8-13",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74862399419266,
+     "lng": -84.39256567781405
+    },
+    {
+     "id": "s8_p14",
+     "name": "POI 8-14",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74518802901771,
+     "lng": -84.38360105672612
+    },
+    {
+     "id": "s8_p15",
+     "name": "POI 8-15",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.748186530867706,
+     "lng": -84.38203199563152
+    },
+    {
+     "id": "s8_p16",
+     "name": "POI 8-16",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.753940896094804,
+     "lng": -84.38586384607304
+    },
+    {
+     "id": "s8_p17",
+     "name": "POI 8-17",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.744917426138976,
+     "lng": -84.39536722082109
+    },
+    {
+     "id": "s8_p18",
+     "name": "POI 8-18",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75413036532504,
+     "lng": -84.39018102438833
+    },
+    {
+     "id": "s8_p19",
+     "name": "POI 8-19",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75097240036802,
+     "lng": -84.38747035105061
+    },
+    {
+     "id": "s8_p20",
+     "name": "POI 8-20",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.748830064840654,
+     "lng": -84.38921886003547
+    },
+    {
+     "id": "s8_p21",
+     "name": "POI 8-21",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74789041799165,
+     "lng": -84.38462220857984
+    },
+    {
+     "id": "s8_p22",
+     "name": "POI 8-22",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75130614353494,
+     "lng": -84.38212182069528
+    },
+    {
+     "id": "s8_p23",
+     "name": "POI 8-23",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.756496870378754,
+     "lng": -84.38530411612903
+    },
+    {
+     "id": "s8_p24",
+     "name": "POI 8-24",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.745353272507785,
+     "lng": -84.38345225300054
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn10",
+   "kind": "medium",
+   "templateId": "sign_hunt",
+   "difficulty": 5,
+   "clueCount": 4,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s9_p0",
+     "name": "POI 9-0",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74463640041735,
+     "lng": -84.39431931781169
+    },
+    {
+     "id": "s9_p1",
+     "name": "POI 9-1",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74215032795685,
+     "lng": -84.38789423377904
+    },
+    {
+     "id": "s9_p2",
+     "name": "POI 9-2",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.753093242270054,
+     "lng": -84.39277133399302
+    },
+    {
+     "id": "s9_p3",
+     "name": "POI 9-3",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.742924880464116,
+     "lng": -84.39049133966861
+    },
+    {
+     "id": "s9_p4",
+     "name": "POI 9-4",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.743539159341495,
+     "lng": -84.3883425322884
+    },
+    {
+     "id": "s9_p5",
+     "name": "POI 9-5",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74348795469968,
+     "lng": -84.38977107206829
+    },
+    {
+     "id": "s9_p6",
+     "name": "POI 9-6",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74518495843597,
+     "lng": -84.38618425563449
+    },
+    {
+     "id": "s9_p7",
+     "name": "POI 9-7",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.751636809549254,
+     "lng": -84.39244332984165
+    },
+    {
+     "id": "s9_p8",
+     "name": "POI 9-8",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.752736985698455,
+     "lng": -84.38348836063139
+    },
+    {
+     "id": "s9_p9",
+     "name": "POI 9-9",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74940811141936,
+     "lng": -84.39133554067293
+    },
+    {
+     "id": "s9_p10",
+     "name": "POI 9-10",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75109705057385,
+     "lng": -84.38427068759263
+    },
+    {
+     "id": "s9_p11",
+     "name": "POI 9-11",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74600853882699,
+     "lng": -84.38046913031093
+    },
+    {
+     "id": "s9_p12",
+     "name": "POI 9-12",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.746925749463344,
+     "lng": -84.38103666931397
+    },
+    {
+     "id": "s9_p13",
+     "name": "POI 9-13",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74845373421888,
+     "lng": -84.38160820742767
+    },
+    {
+     "id": "s9_p14",
+     "name": "POI 9-14",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.749105579132745,
+     "lng": -84.3843383402798
+    },
+    {
+     "id": "s9_p15",
+     "name": "POI 9-15",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75345504863232,
+     "lng": -84.38068453727686
+    },
+    {
+     "id": "s9_p16",
+     "name": "POI 9-16",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75397239306068,
+     "lng": -84.38810600880807
+    },
+    {
+     "id": "s9_p17",
+     "name": "POI 9-17",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74682893496521,
+     "lng": -84.38807113963482
+    },
+    {
+     "id": "s9_p18",
+     "name": "POI 9-18",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74749113722365,
+     "lng": -84.37975799027728
+    },
+    {
+     "id": "s9_p19",
+     "name": "POI 9-19",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74848993401011,
+     "lng": -84.3826015150902
+    },
+    {
+     "id": "s9_p20",
+     "name": "POI 9-20",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75439172872962,
+     "lng": -84.38871593488321
+    },
+    {
+     "id": "s9_p21",
+     "name": "POI 9-21",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.750644878710716,
+     "lng": -84.3863571909766
+    },
+    {
+     "id": "s9_p22",
+     "name": "POI 9-22",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.754108932074395,
+     "lng": -84.38172925889613
+    },
+    {
+     "id": "s9_p23",
+     "name": "POI 9-23",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.741535096943835,
+     "lng": -84.38904146710567
+    },
+    {
+     "id": "s9_p24",
+     "name": "POI 9-24",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74320594853771,
+     "lng": -84.3920066518535
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn11",
+   "kind": "medium",
+   "templateId": "photo_and_find",
+   "difficulty": 1,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s10_p0",
+     "name": "POI 10-0",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75225863806002,
+     "lng": -84.39176341254156
+    },
+    {
+     "id": "s10_p1",
+     "name": "POI 10-1",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75469261166927,
+     "lng": -84.38499278154043
+    },
+    {
+     "id": "s10_p2",
+     "name": "POI 10-2",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74771287446389,
+     "lng": -84.38884491784299
+    },
+    {
+     "id": "s10_p3",
+     "name": "POI 10-3",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74949983403055,
+     "lng": -84.39121489962902
+    },
+    {
+     "id": "s10_p4",
+     "name": "POI 10-4",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75376082800946,
+     "lng": -84.39464485633296
+    },
+    {
+     "id": "s10_p5",
+     "name": "POI 10-5",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74792808040075,
+     "lng": -84.39329525018033
+    },
+    {
+     "id": "s10_p6",
+     "name": "POI 10-6",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.75624212100351,
+     "lng": -84.39161713771843
+    },
+    {
+     "id": "s10_p7",
+     "name": "POI 10-7",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75256622494989,
+     "lng": -84.39597078405346
+    },
+    {
+     "id": "s10_p8",
+     "name": "POI 10-8",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74744895286348,
+     "lng": -84.38766197781915
+    },
+    {
+     "id": "s10_p9",
+     "name": "POI 10-9",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.755886997751006,
+     "lng": -84.38963732486059
+    },
+    {
+     "id": "s10_p10",
+     "name": "POI 10-10",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.748646867011814,
+     "lng": -84.37904294282387
+    },
+    {
+     "id": "s10_p11",
+     "name": "POI 10-11",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75209454579532,
+     "lng": -84.39558794247093
+    },
+    {
+     "id": "s10_p12",
+     "name": "POI 10-12",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74992582985924,
+     "lng": -84.3848275760454
+    },
+    {
+     "id": "s10_p13",
+     "name": "POI 10-13",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75358265500649,
+     "lng": -84.39062506019414
+    },
+    {
+     "id": "s10_p14",
+     "name": "POI 10-14",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74622900784415,
+     "lng": -84.39389662023608
+    },
+    {
+     "id": "s10_p15",
+     "name": "POI 10-15",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.748010541861845,
+     "lng": -84.38083976132572
+    },
+    {
+     "id": "s10_p16",
+     "name": "POI 10-16",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75441190727044,
+     "lng": -84.38892132051406
+    },
+    {
+     "id": "s10_p17",
+     "name": "POI 10-17",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74959550179801,
+     "lng": -84.39459489594115
+    },
+    {
+     "id": "s10_p18",
+     "name": "POI 10-18",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.750813622865735,
+     "lng": -84.38695471210828
+    },
+    {
+     "id": "s10_p19",
+     "name": "POI 10-19",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74736055566703,
+     "lng": -84.38709158936565
+    },
+    {
+     "id": "s10_p20",
+     "name": "POI 10-20",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75233256828441,
+     "lng": -84.39310151976751
+    },
+    {
+     "id": "s10_p21",
+     "name": "POI 10-21",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75046632201391,
+     "lng": -84.38201656764595
+    },
+    {
+     "id": "s10_p22",
+     "name": "POI 10-22",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.746499264976876,
+     "lng": -84.38522739008214
+    },
+    {
+     "id": "s10_p23",
+     "name": "POI 10-23",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74888325698503,
+     "lng": -84.38485658036747
+    },
+    {
+     "id": "s10_p24",
+     "name": "POI 10-24",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75376228417552,
+     "lng": -84.39175655762085
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn12",
+   "kind": "sparse",
+   "templateId": "mixed",
+   "difficulty": 2,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s11_p0",
+     "name": "POI 11-0",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.750183450084485,
+     "lng": -84.38199959577229
+    },
+    {
+     "id": "s11_p1",
+     "name": "POI 11-1",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74518966957079,
+     "lng": -84.39104748992342
+    },
+    {
+     "id": "s11_p2",
+     "name": "POI 11-2",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.756197353125465,
+     "lng": -84.38703007124069
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn13",
+   "kind": "sparse",
+   "templateId": "landmark_trail",
+   "difficulty": 3,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s12_p0",
+     "name": "POI 12-0",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75005277041055,
+     "lng": -84.38587091722287
+    },
+    {
+     "id": "s12_p1",
+     "name": "POI 12-1",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.748290596501526,
+     "lng": -84.39605221613009
+    },
+    {
+     "id": "s12_p2",
+     "name": "POI 12-2",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.743522702453895,
+     "lng": -84.38709452402571
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn14",
+   "kind": "sparse",
+   "templateId": "sign_hunt",
+   "difficulty": 4,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s13_p0",
+     "name": "POI 13-0",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7430363335212,
+     "lng": -84.39251111247147
+    },
+    {
+     "id": "s13_p1",
+     "name": "POI 13-1",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.753005559261815,
+     "lng": -84.3819362198762
+    },
+    {
+     "id": "s13_p2",
+     "name": "POI 13-2",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75068262777879,
+     "lng": -84.3864729933797
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn15",
+   "kind": "sparse",
+   "templateId": "photo_and_find",
+   "difficulty": 5,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 800,
+   "pois": [
+    {
+     "id": "s14_p0",
+     "name": "POI 14-0",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75136695632394,
+     "lng": -84.38969402024426
+    },
+    {
+     "id": "s14_p1",
+     "name": "POI 14-1",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74192703781023,
+     "lng": -84.3841065588564
+    },
+    {
+     "id": "s14_p2",
+     "name": "POI 14-2",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74832531337495,
+     "lng": -84.38466742063333
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn16",
+   "kind": "zoned",
+   "templateId": "mixed",
+   "difficulty": 1,
+   "clueCount": 6,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s15_p0",
+     "name": "POI 15-0",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75572656340488,
+     "lng": -84.38925162564782
+    },
+    {
+     "id": "s15_p1",
+     "name": "POI 15-1",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.742934023337725,
+     "lng": -84.38227420705832
+    },
+    {
+     "id": "s15_p2",
+     "name": "POI 15-2",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.748877010545975,
+     "lng": -84.38826134897123
+    },
+    {
+     "id": "s15_p3",
+     "name": "POI 15-3",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75140244238351,
+     "lng": -84.38995240804725
+    },
+    {
+     "id": "s15_p4",
+     "name": "POI 15-4",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74079749187847,
+     "lng": -84.39185454306617
+    },
+    {
+     "id": "s15_p5",
+     "name": "POI 15-5",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75837887384381,
+     "lng": -84.38618956109521
+    },
+    {
+     "id": "s15_p6",
+     "name": "POI 15-6",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7432142828672,
+     "lng": -84.38524128211937
+    },
+    {
+     "id": "s15_p7",
+     "name": "POI 15-7",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74544103035846,
+     "lng": -84.3923369583401
+    },
+    {
+     "id": "s15_p8",
+     "name": "POI 15-8",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.7494483837109,
+     "lng": -84.38248273910563
+    },
+    {
+     "id": "s15_p9",
+     "name": "POI 15-9",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75142356379881,
+     "lng": -84.39746624232771
+    },
+    {
+     "id": "s15_p10",
+     "name": "POI 15-10",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.752201535278765,
+     "lng": -84.37795294798181
+    },
+    {
+     "id": "s15_p11",
+     "name": "POI 15-11",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74536893788648,
+     "lng": -84.38177681272427
+    },
+    {
+     "id": "s15_p12",
+     "name": "POI 15-12",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.753944149612266,
+     "lng": -84.37817845139323
+    },
+    {
+     "id": "s15_p13",
+     "name": "POI 15-13",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.754659602238476,
+     "lng": -84.38283376318844
+    },
+    {
+     "id": "s15_p14",
+     "name": "POI 15-14",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75591504438152,
+     "lng": -84.38064217576529
+    },
+    {
+     "id": "s15_p15",
+     "name": "POI 15-15",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75323387426485,
+     "lng": -84.37964937974944
+    },
+    {
+     "id": "s15_p16",
+     "name": "POI 15-16",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.739680919786174,
+     "lng": -84.38875282688899
+    },
+    {
+     "id": "s15_p17",
+     "name": "POI 15-17",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74828137949954,
+     "lng": -84.39017711575806
+    },
+    {
+     "id": "s15_p18",
+     "name": "POI 15-18",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75155381961866,
+     "lng": -84.39251066087955
+    },
+    {
+     "id": "s15_p19",
+     "name": "POI 15-19",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.747478395581126,
+     "lng": -84.3776971282038
+    },
+    {
+     "id": "s15_p20",
+     "name": "POI 15-20",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74427538690319,
+     "lng": -84.39076842348524
+    },
+    {
+     "id": "s15_p21",
+     "name": "POI 15-21",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.7514784470604,
+     "lng": -84.3788683144265
+    },
+    {
+     "id": "s15_p22",
+     "name": "POI 15-22",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.7446916681895,
+     "lng": -84.39157368274977
+    },
+    {
+     "id": "s15_p23",
+     "name": "POI 15-23",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.752331053287584,
+     "lng": -84.38283532082984
+    },
+    {
+     "id": "s15_p24",
+     "name": "POI 15-24",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.73944105184401,
+     "lng": -84.38538493396781
+    },
+    {
+     "id": "s15_p25",
+     "name": "POI 15-25",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74215647070279,
+     "lng": -84.39137499331937
+    },
+    {
+     "id": "s15_p26",
+     "name": "POI 15-26",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75175479215443,
+     "lng": -84.3816203853453
+    },
+    {
+     "id": "s15_p27",
+     "name": "POI 15-27",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74586130119121,
+     "lng": -84.39054405656942
+    },
+    {
+     "id": "s15_p28",
+     "name": "POI 15-28",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74495202342899,
+     "lng": -84.39458794827878
+    },
+    {
+     "id": "s15_p29",
+     "name": "POI 15-29",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74594934550066,
+     "lng": -84.39605418093132
+    },
+    {
+     "id": "s15_p30",
+     "name": "POI 15-30",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.740278894338985,
+     "lng": -84.38902131412544
+    },
+    {
+     "id": "s15_p31",
+     "name": "POI 15-31",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75705526848854,
+     "lng": -84.39022637148739
+    },
+    {
+     "id": "s15_p32",
+     "name": "POI 15-32",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75251800010072,
+     "lng": -84.37739485705005
+    },
+    {
+     "id": "s15_p33",
+     "name": "POI 15-33",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75186870193641,
+     "lng": -84.39758851465133
+    },
+    {
+     "id": "s15_p34",
+     "name": "POI 15-34",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74959743648991,
+     "lng": -84.3987932794752
+    },
+    {
+     "id": "s15_p35",
+     "name": "POI 15-35",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74859675362799,
+     "lng": -84.39286562601079
+    },
+    {
+     "id": "s15_p36",
+     "name": "POI 15-36",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75373060279224,
+     "lng": -84.3782612538343
+    },
+    {
+     "id": "s15_p37",
+     "name": "POI 15-37",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.739412922468055,
+     "lng": -84.38611153738069
+    },
+    {
+     "id": "s15_p38",
+     "name": "POI 15-38",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74780020603374,
+     "lng": -84.39438466885782
+    },
+    {
+     "id": "s15_p39",
+     "name": "POI 15-39",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75098032382753,
+     "lng": -84.38669424945594
+    },
+    {
+     "id": "s15_p40",
+     "name": "POI 15-40",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.750513079555,
+     "lng": -84.39209467456017
+    },
+    {
+     "id": "s15_p41",
+     "name": "POI 15-41",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74977957496458,
+     "lng": -84.39284039407221
+    },
+    {
+     "id": "s15_p42",
+     "name": "POI 15-42",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75082026443194,
+     "lng": -84.38683497730995
+    },
+    {
+     "id": "s15_p43",
+     "name": "POI 15-43",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75572111955067,
+     "lng": -84.39306412430118
+    },
+    {
+     "id": "s15_p44",
+     "name": "POI 15-44",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75561685877925,
+     "lng": -84.38111021065515
+    },
+    {
+     "id": "s15_p45",
+     "name": "POI 15-45",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75197957788327,
+     "lng": -84.37771563039286
+    },
+    {
+     "id": "s15_p46",
+     "name": "POI 15-46",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.7440618533513,
+     "lng": -84.3795540502925
+    },
+    {
+     "id": "s15_p47",
+     "name": "POI 15-47",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.747199656592834,
+     "lng": -84.38444454459338
+    },
+    {
+     "id": "s15_p48",
+     "name": "POI 15-48",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.756872172322026,
+     "lng": -84.39313811690425
+    },
+    {
+     "id": "s15_p49",
+     "name": "POI 15-49",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74044177950134,
+     "lng": -84.39381183529974
+    },
+    {
+     "id": "s15_p50",
+     "name": "POI 15-50",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74555551886691,
+     "lng": -84.38292581803096
+    },
+    {
+     "id": "s15_p51",
+     "name": "POI 15-51",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75501364640571,
+     "lng": -84.38545433606376
+    },
+    {
+     "id": "s15_p52",
+     "name": "POI 15-52",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75252781647908,
+     "lng": -84.38807322925939
+    },
+    {
+     "id": "s15_p53",
+     "name": "POI 15-53",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.748729355247555,
+     "lng": -84.37712041574675
+    },
+    {
+     "id": "s15_p54",
+     "name": "POI 15-54",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.750670981610284,
+     "lng": -84.38828924819619
+    },
+    {
+     "id": "s15_p55",
+     "name": "POI 15-55",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74083274606093,
+     "lng": -84.38487968005049
+    },
+    {
+     "id": "s15_p56",
+     "name": "POI 15-56",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.754387062535834,
+     "lng": -84.38118899413362
+    },
+    {
+     "id": "s15_p57",
+     "name": "POI 15-57",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75322002599093,
+     "lng": -84.39723933327217
+    },
+    {
+     "id": "s15_p58",
+     "name": "POI 15-58",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74802970411767,
+     "lng": -84.38285279909947
+    },
+    {
+     "id": "s15_p59",
+     "name": "POI 15-59",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.7577239784771,
+     "lng": -84.38415530788963
+    },
+    {
+     "id": "s15_p60",
+     "name": "POI 15-60",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.745814801296554,
+     "lng": -84.3873549825459
+    },
+    {
+     "id": "s15_p61",
+     "name": "POI 15-61",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75151329458212,
+     "lng": -84.38240479121119
+    },
+    {
+     "id": "s15_p62",
+     "name": "POI 15-62",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.754550516063865,
+     "lng": -84.39646507068413
+    },
+    {
+     "id": "s15_p63",
+     "name": "POI 15-63",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75481489302164,
+     "lng": -84.37927397026402
+    },
+    {
+     "id": "s15_p64",
+     "name": "POI 15-64",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74894367023533,
+     "lng": -84.39072608197975
+    },
+    {
+     "id": "s15_p65",
+     "name": "POI 15-65",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75154562178932,
+     "lng": -84.38966355035586
+    },
+    {
+     "id": "s15_p66",
+     "name": "POI 15-66",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75389284030324,
+     "lng": -84.37799571389472
+    },
+    {
+     "id": "s15_p67",
+     "name": "POI 15-67",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74652473841199,
+     "lng": -84.38450251424787
+    },
+    {
+     "id": "s15_p68",
+     "name": "POI 15-68",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74475771514901,
+     "lng": -84.38283115076553
+    },
+    {
+     "id": "s15_p69",
+     "name": "POI 15-69",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.747775273437384,
+     "lng": -84.38054738233322
+    }
+   ],
+   "zones": [
+    {
+     "lat": 33.7482568589275,
+     "lng": -84.38603275433645,
+     "radiusMeters": 350
+    },
+    {
+     "lat": 33.745063768591436,
+     "lng": -84.38539817105746,
+     "radiusMeters": 250
+    }
+   ]
+  },
+  {
+   "id": "scn17",
+   "kind": "zoned",
+   "templateId": "landmark_trail",
+   "difficulty": 2,
+   "clueCount": 3,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s16_p0",
+     "name": "POI 16-0",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74438332042069,
+     "lng": -84.37860616836153
+    },
+    {
+     "id": "s16_p1",
+     "name": "POI 16-1",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.751596973175175,
+     "lng": -84.39473608867385
+    },
+    {
+     "id": "s16_p2",
+     "name": "POI 16-2",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75548525034187,
+     "lng": -84.39554408796697
+    },
+    {
+     "id": "s16_p3",
+     "name": "POI 16-3",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75099389339075,
+     "lng": -84.37904073557277
+    },
+    {
+     "id": "s16_p4",
+     "name": "POI 16-4",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74611779273317,
+     "lng": -84.38988093536813
+    },
+    {
+     "id": "s16_p5",
+     "name": "POI 16-5",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.7566912729433,
+     "lng": -84.39286370403705
+    },
+    {
+     "id": "s16_p6",
+     "name": "POI 16-6",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74408569150688,
+     "lng": -84.39398801814467
+    },
+    {
+     "id": "s16_p7",
+     "name": "POI 16-7",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.7527253760073,
+     "lng": -84.39865197792625
+    },
+    {
+     "id": "s16_p8",
+     "name": "POI 16-8",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75079338859814,
+     "lng": -84.39773266578874
+    },
+    {
+     "id": "s16_p9",
+     "name": "POI 16-9",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74365023605266,
+     "lng": -84.39662589878961
+    },
+    {
+     "id": "s16_p10",
+     "name": "POI 16-10",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74681883597218,
+     "lng": -84.37660085348472
+    },
+    {
+     "id": "s16_p11",
+     "name": "POI 16-11",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74679401745864,
+     "lng": -84.38129230379175
+    },
+    {
+     "id": "s16_p12",
+     "name": "POI 16-12",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.742398116771334,
+     "lng": -84.3862399485227
+    },
+    {
+     "id": "s16_p13",
+     "name": "POI 16-13",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75666325929763,
+     "lng": -84.38671799310626
+    },
+    {
+     "id": "s16_p14",
+     "name": "POI 16-14",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.7458744961631,
+     "lng": -84.393094795086
+    },
+    {
+     "id": "s16_p15",
+     "name": "POI 16-15",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75041444132056,
+     "lng": -84.38950043511025
+    },
+    {
+     "id": "s16_p16",
+     "name": "POI 16-16",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74333349103408,
+     "lng": -84.3968830724693
+    },
+    {
+     "id": "s16_p17",
+     "name": "POI 16-17",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.745544721753724,
+     "lng": -84.3905725442765
+    },
+    {
+     "id": "s16_p18",
+     "name": "POI 16-18",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75378592444856,
+     "lng": -84.39517004291967
+    },
+    {
+     "id": "s16_p19",
+     "name": "POI 16-19",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75736100043022,
+     "lng": -84.38489291020872
+    },
+    {
+     "id": "s16_p20",
+     "name": "POI 16-20",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75246020910614,
+     "lng": -84.3812538339978
+    },
+    {
+     "id": "s16_p21",
+     "name": "POI 16-21",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74686881064361,
+     "lng": -84.39766076680306
+    },
+    {
+     "id": "s16_p22",
+     "name": "POI 16-22",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74707061082088,
+     "lng": -84.39228961587865
+    },
+    {
+     "id": "s16_p23",
+     "name": "POI 16-23",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74872876428338,
+     "lng": -84.38473918770457
+    },
+    {
+     "id": "s16_p24",
+     "name": "POI 16-24",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75200503011674,
+     "lng": -84.3989900913467
+    },
+    {
+     "id": "s16_p25",
+     "name": "POI 16-25",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.745618647121695,
+     "lng": -84.38860389233591
+    },
+    {
+     "id": "s16_p26",
+     "name": "POI 16-26",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.7462998831929,
+     "lng": -84.39608897498469
+    },
+    {
+     "id": "s16_p27",
+     "name": "POI 16-27",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.75556703915855,
+     "lng": -84.39150634708635
+    },
+    {
+     "id": "s16_p28",
+     "name": "POI 16-28",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.746511882789235,
+     "lng": -84.38662588894633
+    },
+    {
+     "id": "s16_p29",
+     "name": "POI 16-29",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75208146288666,
+     "lng": -84.38652505147944
+    },
+    {
+     "id": "s16_p30",
+     "name": "POI 16-30",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75281634666567,
+     "lng": -84.3896164103908
+    },
+    {
+     "id": "s16_p31",
+     "name": "POI 16-31",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75678549953644,
+     "lng": -84.39381212997078
+    },
+    {
+     "id": "s16_p32",
+     "name": "POI 16-32",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75124826467021,
+     "lng": -84.39919130162062
+    },
+    {
+     "id": "s16_p33",
+     "name": "POI 16-33",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74615601460669,
+     "lng": -84.38964442524352
+    },
+    {
+     "id": "s16_p34",
+     "name": "POI 16-34",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.749277410596115,
+     "lng": -84.39417998886252
+    },
+    {
+     "id": "s16_p35",
+     "name": "POI 16-35",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.753090676528004,
+     "lng": -84.39853856556313
+    },
+    {
+     "id": "s16_p36",
+     "name": "POI 16-36",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74842248538981,
+     "lng": -84.37774926804877
+    },
+    {
+     "id": "s16_p37",
+     "name": "POI 16-37",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.746852994676715,
+     "lng": -84.3852151246017
+    },
+    {
+     "id": "s16_p38",
+     "name": "POI 16-38",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74238239814464,
+     "lng": -84.38766443356442
+    },
+    {
+     "id": "s16_p39",
+     "name": "POI 16-39",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74390583120265,
+     "lng": -84.39352403274795
+    },
+    {
+     "id": "s16_p40",
+     "name": "POI 16-40",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.752094337789345,
+     "lng": -84.38480391002379
+    },
+    {
+     "id": "s16_p41",
+     "name": "POI 16-41",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74916376476208,
+     "lng": -84.39491002728978
+    },
+    {
+     "id": "s16_p42",
+     "name": "POI 16-42",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75116520343667,
+     "lng": -84.37746921513305
+    },
+    {
+     "id": "s16_p43",
+     "name": "POI 16-43",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.75033158263924,
+     "lng": -84.39392930326271
+    },
+    {
+     "id": "s16_p44",
+     "name": "POI 16-44",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74627770830892,
+     "lng": -84.38243250751476
+    },
+    {
+     "id": "s16_p45",
+     "name": "POI 16-45",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74689654848943,
+     "lng": -84.37893735225288
+    },
+    {
+     "id": "s16_p46",
+     "name": "POI 16-46",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74163738048988,
+     "lng": -84.38642839554568
+    },
+    {
+     "id": "s16_p47",
+     "name": "POI 16-47",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74663139134208,
+     "lng": -84.39649131605647
+    },
+    {
+     "id": "s16_p48",
+     "name": "POI 16-48",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.740434635287976,
+     "lng": -84.39369272597554
+    },
+    {
+     "id": "s16_p49",
+     "name": "POI 16-49",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75472143135141,
+     "lng": -84.39541606246307
+    },
+    {
+     "id": "s16_p50",
+     "name": "POI 16-50",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.7467342273856,
+     "lng": -84.38671452120657
+    },
+    {
+     "id": "s16_p51",
+     "name": "POI 16-51",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74924837187325,
+     "lng": -84.39394825870299
+    },
+    {
+     "id": "s16_p52",
+     "name": "POI 16-52",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74242069730879,
+     "lng": -84.38411631802448
+    },
+    {
+     "id": "s16_p53",
+     "name": "POI 16-53",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75039757339878,
+     "lng": -84.39468390253866
+    },
+    {
+     "id": "s16_p54",
+     "name": "POI 16-54",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74119963127762,
+     "lng": -84.39360095882626
+    },
+    {
+     "id": "s16_p55",
+     "name": "POI 16-55",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.745628744622614,
+     "lng": -84.39544808228254
+    },
+    {
+     "id": "s16_p56",
+     "name": "POI 16-56",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.75472803695622,
+     "lng": -84.3974709690092
+    },
+    {
+     "id": "s16_p57",
+     "name": "POI 16-57",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.75520941012549,
+     "lng": -84.39648800329286
+    },
+    {
+     "id": "s16_p58",
+     "name": "POI 16-58",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74475765311671,
+     "lng": -84.38657957324354
+    },
+    {
+     "id": "s16_p59",
+     "name": "POI 16-59",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75711083779291,
+     "lng": -84.39134300851529
+    },
+    {
+     "id": "s16_p60",
+     "name": "POI 16-60",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75232520288499,
+     "lng": -84.39557053590039
+    },
+    {
+     "id": "s16_p61",
+     "name": "POI 16-61",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.755476396476325,
+     "lng": -84.38338887817336
+    },
+    {
+     "id": "s16_p62",
+     "name": "POI 16-62",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75630551594771,
+     "lng": -84.38938558311274
+    },
+    {
+     "id": "s16_p63",
+     "name": "POI 16-63",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75071510671201,
+     "lng": -84.3778302213897
+    },
+    {
+     "id": "s16_p64",
+     "name": "POI 16-64",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74962239180362,
+     "lng": -84.39747611963166
+    },
+    {
+     "id": "s16_p65",
+     "name": "POI 16-65",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75819886890158,
+     "lng": -84.39028286232309
+    },
+    {
+     "id": "s16_p66",
+     "name": "POI 16-66",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.747456649111946,
+     "lng": -84.37772098127077
+    },
+    {
+     "id": "s16_p67",
+     "name": "POI 16-67",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74837230894414,
+     "lng": -84.37993982491611
+    },
+    {
+     "id": "s16_p68",
+     "name": "POI 16-68",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75517657045228,
+     "lng": -84.39450981062832
+    },
+    {
+     "id": "s16_p69",
+     "name": "POI 16-69",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.7475207341934,
+     "lng": -84.37644826050446
+    }
+   ],
+   "zones": [
+    {
+     "lat": 33.748204394805,
+     "lng": -84.38606265987057,
+     "radiusMeters": 350
+    },
+    {
+     "lat": 33.75348888892835,
+     "lng": -84.38818612496884,
+     "radiusMeters": 250
+    }
+   ]
+  },
+  {
+   "id": "scn18",
+   "kind": "zoned",
+   "templateId": "sign_hunt",
+   "difficulty": 3,
+   "clueCount": 4,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 1000,
+   "pois": [
+    {
+     "id": "s17_p0",
+     "name": "POI 17-0",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74131934437742,
+     "lng": -84.38425917727146
+    },
+    {
+     "id": "s17_p1",
+     "name": "POI 17-1",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.745746834163675,
+     "lng": -84.38704009148509
+    },
+    {
+     "id": "s17_p2",
+     "name": "POI 17-2",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74942151903142,
+     "lng": -84.39842866550438
+    },
+    {
+     "id": "s17_p3",
+     "name": "POI 17-3",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74687546847884,
+     "lng": -84.37835017267176
+    },
+    {
+     "id": "s17_p4",
+     "name": "POI 17-4",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.754609115459594,
+     "lng": -84.39333666344379
+    },
+    {
+     "id": "s17_p5",
+     "name": "POI 17-5",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74258368285229,
+     "lng": -84.39226444736435
+    },
+    {
+     "id": "s17_p6",
+     "name": "POI 17-6",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74774528190723,
+     "lng": -84.38754877594305
+    },
+    {
+     "id": "s17_p7",
+     "name": "POI 17-7",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.758212780355265,
+     "lng": -84.3902200898064
+    },
+    {
+     "id": "s17_p8",
+     "name": "POI 17-8",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74070671952053,
+     "lng": -84.39285188935044
+    },
+    {
+     "id": "s17_p9",
+     "name": "POI 17-9",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74959428824052,
+     "lng": -84.37786775279872
+    },
+    {
+     "id": "s17_p10",
+     "name": "POI 17-10",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74987668388776,
+     "lng": -84.39018665872487
+    },
+    {
+     "id": "s17_p11",
+     "name": "POI 17-11",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.75697238284636,
+     "lng": -84.38282216283476
+    },
+    {
+     "id": "s17_p12",
+     "name": "POI 17-12",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75204926776987,
+     "lng": -84.37703269452983
+    },
+    {
+     "id": "s17_p13",
+     "name": "POI 17-13",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74759195538278,
+     "lng": -84.3886714619403
+    },
+    {
+     "id": "s17_p14",
+     "name": "POI 17-14",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7526800885176,
+     "lng": -84.39898834444459
+    },
+    {
+     "id": "s17_p15",
+     "name": "POI 17-15",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.753729318154434,
+     "lng": -84.38905595618164
+    },
+    {
+     "id": "s17_p16",
+     "name": "POI 17-16",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.739685774356616,
+     "lng": -84.38992573833275
+    },
+    {
+     "id": "s17_p17",
+     "name": "POI 17-17",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.757591468408414,
+     "lng": -84.38673756744238
+    },
+    {
+     "id": "s17_p18",
+     "name": "POI 17-18",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.746254675388,
+     "lng": -84.3990286310799
+    },
+    {
+     "id": "s17_p19",
+     "name": "POI 17-19",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74547330548655,
+     "lng": -84.38403613577529
+    },
+    {
+     "id": "s17_p20",
+     "name": "POI 17-20",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75016402220141,
+     "lng": -84.39934097786755
+    },
+    {
+     "id": "s17_p21",
+     "name": "POI 17-21",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74494924809551,
+     "lng": -84.3842234776546
+    },
+    {
+     "id": "s17_p22",
+     "name": "POI 17-22",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.7448460095903,
+     "lng": -84.39142989569054
+    },
+    {
+     "id": "s17_p23",
+     "name": "POI 17-23",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.749836020104496,
+     "lng": -84.38510995478791
+    },
+    {
+     "id": "s17_p24",
+     "name": "POI 17-24",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74576550124937,
+     "lng": -84.39194430320306
+    },
+    {
+     "id": "s17_p25",
+     "name": "POI 17-25",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74277662488308,
+     "lng": -84.3832149367222
+    },
+    {
+     "id": "s17_p26",
+     "name": "POI 17-26",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74476076484288,
+     "lng": -84.38850397640736
+    },
+    {
+     "id": "s17_p27",
+     "name": "POI 17-27",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74860095759603,
+     "lng": -84.39600474670128
+    },
+    {
+     "id": "s17_p28",
+     "name": "POI 17-28",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.745903210406304,
+     "lng": -84.39620870482199
+    },
+    {
+     "id": "s17_p29",
+     "name": "POI 17-29",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.754659525206584,
+     "lng": -84.38101960450236
+    },
+    {
+     "id": "s17_p30",
+     "name": "POI 17-30",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.75704196338176,
+     "lng": -84.38906220920087
+    },
+    {
+     "id": "s17_p31",
+     "name": "POI 17-31",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74614603219742,
+     "lng": -84.37953161506721
+    },
+    {
+     "id": "s17_p32",
+     "name": "POI 17-32",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.757903939192424,
+     "lng": -84.38829317317435
+    },
+    {
+     "id": "s17_p33",
+     "name": "POI 17-33",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75514292362645,
+     "lng": -84.39075077508019
+    },
+    {
+     "id": "s17_p34",
+     "name": "POI 17-34",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.739757661872076,
+     "lng": -84.38826332441005
+    },
+    {
+     "id": "s17_p35",
+     "name": "POI 17-35",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.75088025116823,
+     "lng": -84.39953741626157
+    },
+    {
+     "id": "s17_p36",
+     "name": "POI 17-36",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74992226525971,
+     "lng": -84.39635217749033
+    },
+    {
+     "id": "s17_p37",
+     "name": "POI 17-37",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.745901970190374,
+     "lng": -84.39432089790083
+    },
+    {
+     "id": "s17_p38",
+     "name": "POI 17-38",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74615314818802,
+     "lng": -84.39188450368395
+    },
+    {
+     "id": "s17_p39",
+     "name": "POI 17-39",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74267478083304,
+     "lng": -84.38566993668462
+    },
+    {
+     "id": "s17_p40",
+     "name": "POI 17-40",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74051137089697,
+     "lng": -84.3904477163829
+    },
+    {
+     "id": "s17_p41",
+     "name": "POI 17-41",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74594045209296,
+     "lng": -84.39369687894057
+    },
+    {
+     "id": "s17_p42",
+     "name": "POI 17-42",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.75769720527679,
+     "lng": -84.38772849348183
+    },
+    {
+     "id": "s17_p43",
+     "name": "POI 17-43",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74380490294391,
+     "lng": -84.38360140493063
+    },
+    {
+     "id": "s17_p44",
+     "name": "POI 17-44",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.747712874961586,
+     "lng": -84.38114017677094
+    },
+    {
+     "id": "s17_p45",
+     "name": "POI 17-45",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74003519322257,
+     "lng": -84.38691832661947
+    },
+    {
+     "id": "s17_p46",
+     "name": "POI 17-46",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74395281080347,
+     "lng": -84.39718573631512
+    },
+    {
+     "id": "s17_p47",
+     "name": "POI 17-47",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75547667646152,
+     "lng": -84.38307444987811
+    },
+    {
+     "id": "s17_p48",
+     "name": "POI 17-48",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.746390223761345,
+     "lng": -84.38358956901016
+    },
+    {
+     "id": "s17_p49",
+     "name": "POI 17-49",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74607998045166,
+     "lng": -84.38689418885903
+    },
+    {
+     "id": "s17_p50",
+     "name": "POI 17-50",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74208754685447,
+     "lng": -84.38148325242787
+    },
+    {
+     "id": "s17_p51",
+     "name": "POI 17-51",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74181148875874,
+     "lng": -84.39216869125386
+    },
+    {
+     "id": "s17_p52",
+     "name": "POI 17-52",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74888510581892,
+     "lng": -84.38900006823643
+    },
+    {
+     "id": "s17_p53",
+     "name": "POI 17-53",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74785548977303,
+     "lng": -84.39702795678059
+    },
+    {
+     "id": "s17_p54",
+     "name": "POI 17-54",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.754530511546704,
+     "lng": -84.3820106143849
+    },
+    {
+     "id": "s17_p55",
+     "name": "POI 17-55",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.745053818057194,
+     "lng": -84.37993144717477
+    },
+    {
+     "id": "s17_p56",
+     "name": "POI 17-56",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74155953251656,
+     "lng": -84.38644950901633
+    },
+    {
+     "id": "s17_p57",
+     "name": "POI 17-57",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74925481838344,
+     "lng": -84.37876988613418
+    },
+    {
+     "id": "s17_p58",
+     "name": "POI 17-58",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75425693360584,
+     "lng": -84.384661785885
+    },
+    {
+     "id": "s17_p59",
+     "name": "POI 17-59",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74277813810443,
+     "lng": -84.38817137295356
+    },
+    {
+     "id": "s17_p60",
+     "name": "POI 17-60",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74307002369837,
+     "lng": -84.39703789701558
+    },
+    {
+     "id": "s17_p61",
+     "name": "POI 17-61",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74702642851339,
+     "lng": -84.38785856293741
+    },
+    {
+     "id": "s17_p62",
+     "name": "POI 17-62",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75181660001485,
+     "lng": -84.38789963102191
+    },
+    {
+     "id": "s17_p63",
+     "name": "POI 17-63",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74543409097675,
+     "lng": -84.39121091332507
+    },
+    {
+     "id": "s17_p64",
+     "name": "POI 17-64",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.744465788373354,
+     "lng": -84.39548755294463
+    },
+    {
+     "id": "s17_p65",
+     "name": "POI 17-65",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.752294886662774,
+     "lng": -84.39622193489463
+    },
+    {
+     "id": "s17_p66",
+     "name": "POI 17-66",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74131868088188,
+     "lng": -84.38373326528692
+    },
+    {
+     "id": "s17_p67",
+     "name": "POI 17-67",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75616554162295,
+     "lng": -84.39030320360902
+    },
+    {
+     "id": "s17_p68",
+     "name": "POI 17-68",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.749988679391585,
+     "lng": -84.3889526431778
+    },
+    {
+     "id": "s17_p69",
+     "name": "POI 17-69",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.749470070185396,
+     "lng": -84.39883442551809
+    }
+   ],
+   "zones": [
+    {
+     "lat": 33.74920860782868,
+     "lng": -84.39014613928548,
+     "radiusMeters": 350
+    },
+    {
+     "lat": 33.748090464555574,
+     "lng": -84.39328997163192,
+     "radiusMeters": 250
+    }
+   ]
+  },
+  {
+   "id": "scn19",
+   "kind": "tiny",
+   "templateId": "photo_and_find",
+   "difficulty": 4,
+   "clueCount": 5,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 150,
+   "pois": [
+    {
+     "id": "s18_p0",
+     "name": "POI 18-0",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74902628730095,
+     "lng": -84.38752081937923
+    },
+    {
+     "id": "s18_p1",
+     "name": "POI 18-1",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74813126854359,
+     "lng": -84.38908739280795
+    },
+    {
+     "id": "s18_p2",
+     "name": "POI 18-2",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.749892073784586,
+     "lng": -84.38804648413425
+    },
+    {
+     "id": "s18_p3",
+     "name": "POI 18-3",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74775783761189,
+     "lng": -84.38790416287532
+    },
+    {
+     "id": "s18_p4",
+     "name": "POI 18-4",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74908326806253,
+     "lng": -84.38847275329478
+    },
+    {
+     "id": "s18_p5",
+     "name": "POI 18-5",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74880598620822,
+     "lng": -84.38800578992274
+    },
+    {
+     "id": "s18_p6",
+     "name": "POI 18-6",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.7501033811545,
+     "lng": -84.38817643895173
+    },
+    {
+     "id": "s18_p7",
+     "name": "POI 18-7",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74896888782906,
+     "lng": -84.38826857007065
+    },
+    {
+     "id": "s18_p8",
+     "name": "POI 18-8",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74900469539768,
+     "lng": -84.38705936126861
+    },
+    {
+     "id": "s18_p9",
+     "name": "POI 18-9",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74843058828244,
+     "lng": -84.38930424442323
+    },
+    {
+     "id": "s18_p10",
+     "name": "POI 18-10",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74864744295452,
+     "lng": -84.38847932085513
+    },
+    {
+     "id": "s18_p11",
+     "name": "POI 18-11",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.75001022554595,
+     "lng": -84.38918099463129
+    },
+    {
+     "id": "s18_p12",
+     "name": "POI 18-12",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74789834306653,
+     "lng": -84.38850684789143
+    },
+    {
+     "id": "s18_p13",
+     "name": "POI 18-13",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74962508731759,
+     "lng": -84.38641491460386
+    },
+    {
+     "id": "s18_p14",
+     "name": "POI 18-14",
+     "category": "object",
+     "area": "zone 2",
+     "lat": 33.74825910625877,
+     "lng": -84.38861506002696
+    },
+    {
+     "id": "s18_p15",
+     "name": "POI 18-15",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74875733396059,
+     "lng": -84.38941827630576
+    },
+    {
+     "id": "s18_p16",
+     "name": "POI 18-16",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74918776746915,
+     "lng": -84.38903429170736
+    },
+    {
+     "id": "s18_p17",
+     "name": "POI 18-17",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.749137383512746,
+     "lng": -84.3883398361692
+    },
+    {
+     "id": "s18_p18",
+     "name": "POI 18-18",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74916571546352,
+     "lng": -84.38788446891958
+    },
+    {
+     "id": "s18_p19",
+     "name": "POI 18-19",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74895498510868,
+     "lng": -84.387990456678
+    },
+    {
+     "id": "s18_p20",
+     "name": "POI 18-20",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.74834734013911,
+     "lng": -84.38747811202835
+    },
+    {
+     "id": "s18_p21",
+     "name": "POI 18-21",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74853105293014,
+     "lng": -84.38654109836298
+    },
+    {
+     "id": "s18_p22",
+     "name": "POI 18-22",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.74931474481873,
+     "lng": -84.38824444756867
+    },
+    {
+     "id": "s18_p23",
+     "name": "POI 18-23",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.74883236924093,
+     "lng": -84.3892736866921
+    },
+    {
+     "id": "s18_p24",
+     "name": "POI 18-24",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74939511198528,
+     "lng": -84.38784101358259
+    },
+    {
+     "id": "s18_p25",
+     "name": "POI 18-25",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.748114818704686,
+     "lng": -84.38893153094193
+    },
+    {
+     "id": "s18_p26",
+     "name": "POI 18-26",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75024700044674,
+     "lng": -84.38718233056247
+    },
+    {
+     "id": "s18_p27",
+     "name": "POI 18-27",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7503520280759,
+     "lng": -84.38795923635007
+    },
+    {
+     "id": "s18_p28",
+     "name": "POI 18-28",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75029305782776,
+     "lng": -84.3881571260201
+    },
+    {
+     "id": "s18_p29",
+     "name": "POI 18-29",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74901615965026,
+     "lng": -84.38882475660164
+    },
+    {
+     "id": "s18_p30",
+     "name": "POI 18-30",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74979778990033,
+     "lng": -84.38828440277435
+    },
+    {
+     "id": "s18_p31",
+     "name": "POI 18-31",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7484085797107,
+     "lng": -84.38840274060416
+    },
+    {
+     "id": "s18_p32",
+     "name": "POI 18-32",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74803123043791,
+     "lng": -84.38765410802785
+    },
+    {
+     "id": "s18_p33",
+     "name": "POI 18-33",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74936097256144,
+     "lng": -84.38794639898708
+    },
+    {
+     "id": "s18_p34",
+     "name": "POI 18-34",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74952773961115,
+     "lng": -84.38958325988513
+    },
+    {
+     "id": "s18_p35",
+     "name": "POI 18-35",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74823781732472,
+     "lng": -84.38910207737533
+    },
+    {
+     "id": "s18_p36",
+     "name": "POI 18-36",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.74786618388236,
+     "lng": -84.38733081816562
+    },
+    {
+     "id": "s18_p37",
+     "name": "POI 18-37",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.75015194207749,
+     "lng": -84.38810678556781
+    },
+    {
+     "id": "s18_p38",
+     "name": "POI 18-38",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74908383196197,
+     "lng": -84.38738962590499
+    },
+    {
+     "id": "s18_p39",
+     "name": "POI 18-39",
+     "category": "sign",
+     "area": "zone 0",
+     "lat": 33.75028877219874,
+     "lng": -84.38755177453051
+    }
+   ],
+   "zones": []
+  },
+  {
+   "id": "scn20",
+   "kind": "tiny",
+   "templateId": "mixed",
+   "difficulty": 5,
+   "clueCount": 6,
+   "center": {
+    "lat": 33.749,
+    "lng": -84.388
+   },
+   "radiusMeters": 150,
+   "pois": [
+    {
+     "id": "s19_p0",
+     "name": "POI 19-0",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.7482430486074,
+     "lng": -84.38705300188445
+    },
+    {
+     "id": "s19_p1",
+     "name": "POI 19-1",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.748240217420154,
+     "lng": -84.38743631530271
+    },
+    {
+     "id": "s19_p2",
+     "name": "POI 19-2",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74975851305795,
+     "lng": -84.38713105170845
+    },
+    {
+     "id": "s19_p3",
+     "name": "POI 19-3",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75030995395051,
+     "lng": -84.3871705763732
+    },
+    {
+     "id": "s19_p4",
+     "name": "POI 19-4",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74818898379844,
+     "lng": -84.38656887568497
+    },
+    {
+     "id": "s19_p5",
+     "name": "POI 19-5",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.7496237051145,
+     "lng": -84.38862702772855
+    },
+    {
+     "id": "s19_p6",
+     "name": "POI 19-6",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74874937139091,
+     "lng": -84.38967579355904
+    },
+    {
+     "id": "s19_p7",
+     "name": "POI 19-7",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.749555093056394,
+     "lng": -84.38859742059519
+    },
+    {
+     "id": "s19_p8",
+     "name": "POI 19-8",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74896814893201,
+     "lng": -84.38699673695862
+    },
+    {
+     "id": "s19_p9",
+     "name": "POI 19-9",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.74944046102913,
+     "lng": -84.38951700683381
+    },
+    {
+     "id": "s19_p10",
+     "name": "POI 19-10",
+     "category": "object",
+     "area": "zone 4",
+     "lat": 33.74866239920607,
+     "lng": -84.38673636396038
+    },
+    {
+     "id": "s19_p11",
+     "name": "POI 19-11",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74901216397357,
+     "lng": -84.38750362457925
+    },
+    {
+     "id": "s19_p12",
+     "name": "POI 19-12",
+     "category": "object",
+     "area": "zone 0",
+     "lat": 33.75025882759409,
+     "lng": -84.38817938485163
+    },
+    {
+     "id": "s19_p13",
+     "name": "POI 19-13",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.74770525045817,
+     "lng": -84.38789331916212
+    },
+    {
+     "id": "s19_p14",
+     "name": "POI 19-14",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.748622897130524,
+     "lng": -84.38646720678965
+    },
+    {
+     "id": "s19_p15",
+     "name": "POI 19-15",
+     "category": "landmark",
+     "area": "zone 2",
+     "lat": 33.75030201237354,
+     "lng": -84.38783315161443
+    },
+    {
+     "id": "s19_p16",
+     "name": "POI 19-16",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.7481610733484,
+     "lng": -84.38667292228932
+    },
+    {
+     "id": "s19_p17",
+     "name": "POI 19-17",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.749824523643994,
+     "lng": -84.3870432006175
+    },
+    {
+     "id": "s19_p18",
+     "name": "POI 19-18",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.75020399937992,
+     "lng": -84.38771799045668
+    },
+    {
+     "id": "s19_p19",
+     "name": "POI 19-19",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.749259339527356,
+     "lng": -84.38790497804251
+    },
+    {
+     "id": "s19_p20",
+     "name": "POI 19-20",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.749865348368004,
+     "lng": -84.3872447172001
+    },
+    {
+     "id": "s19_p21",
+     "name": "POI 19-21",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74902954736266,
+     "lng": -84.38624379280787
+    },
+    {
+     "id": "s19_p22",
+     "name": "POI 19-22",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.748729134762314,
+     "lng": -84.3895623281073
+    },
+    {
+     "id": "s19_p23",
+     "name": "POI 19-23",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.749207986628946,
+     "lng": -84.38831691365736
+    },
+    {
+     "id": "s19_p24",
+     "name": "POI 19-24",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74810828982528,
+     "lng": -84.3889385620284
+    },
+    {
+     "id": "s19_p25",
+     "name": "POI 19-25",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.749775529150156,
+     "lng": -84.38673295970656
+    },
+    {
+     "id": "s19_p26",
+     "name": "POI 19-26",
+     "category": "landmark",
+     "area": "zone 4",
+     "lat": 33.749661504501596,
+     "lng": -84.38908052974024
+    },
+    {
+     "id": "s19_p27",
+     "name": "POI 19-27",
+     "category": "object",
+     "area": "zone 3",
+     "lat": 33.750318627185564,
+     "lng": -84.38772742530132
+    },
+    {
+     "id": "s19_p28",
+     "name": "POI 19-28",
+     "category": "landmark",
+     "area": "zone 3",
+     "lat": 33.749000564173166,
+     "lng": -84.3865951042358
+    },
+    {
+     "id": "s19_p29",
+     "name": "POI 19-29",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74849480623757,
+     "lng": -84.38912528485226
+    },
+    {
+     "id": "s19_p30",
+     "name": "POI 19-30",
+     "category": "landmark",
+     "area": "zone 1",
+     "lat": 33.74945943615678,
+     "lng": -84.38883557919927
+    },
+    {
+     "id": "s19_p31",
+     "name": "POI 19-31",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.74983042083917,
+     "lng": -84.3867021910858
+    },
+    {
+     "id": "s19_p32",
+     "name": "POI 19-32",
+     "category": "sign",
+     "area": "zone 3",
+     "lat": 33.74942947691706,
+     "lng": -84.38653027806006
+    },
+    {
+     "id": "s19_p33",
+     "name": "POI 19-33",
+     "category": "sign",
+     "area": "zone 4",
+     "lat": 33.74991142247914,
+     "lng": -84.38755896807243
+    },
+    {
+     "id": "s19_p34",
+     "name": "POI 19-34",
+     "category": "sign",
+     "area": "zone 2",
+     "lat": 33.749423631085136,
+     "lng": -84.38869731060062
+    },
+    {
+     "id": "s19_p35",
+     "name": "POI 19-35",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.74879337474275,
+     "lng": -84.38638243068196
+    },
+    {
+     "id": "s19_p36",
+     "name": "POI 19-36",
+     "category": "sign",
+     "area": "zone 1",
+     "lat": 33.747611093965695,
+     "lng": -84.38805471742796
+    },
+    {
+     "id": "s19_p37",
+     "name": "POI 19-37",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74796140569267,
+     "lng": -84.38862697254503
+    },
+    {
+     "id": "s19_p38",
+     "name": "POI 19-38",
+     "category": "landmark",
+     "area": "zone 0",
+     "lat": 33.74838897727594,
+     "lng": -84.3894562634137
+    },
+    {
+     "id": "s19_p39",
+     "name": "POI 19-39",
+     "category": "object",
+     "area": "zone 1",
+     "lat": 33.74820796924289,
+     "lng": -84.38656185425158
+    }
+   ],
+   "zones": []
+  }
+ ]
+}

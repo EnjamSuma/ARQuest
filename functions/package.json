@@ -1,0 +1,16 @@
+{
+  "name": "functions",
+  "description": "ARQuest Cloud Functions",
+  "engines": { "node": "20" },
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "eval": "node ../eval/run_eval.js",
+    "simulate": "node ../eval/simulate_policy.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.0.1"
+  }
+}
