@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ARQuest: AR Scavenger Hunt (Flutter + Firebase)
 
 Team: Tejaswini Kolliboni, Suma Enjam. Graduate track. Proposal due Nov 22, 2026. Final due Dec 13, 2026.
@@ -87,3 +88,7 @@ On GitHub: Settings > Collaborators > add Suma. Protect `main` (require a pull r
 ## Security notes
 
 Never commit `google-services.json`, `GoogleService-Info.plist` or service-account keys (already in `.gitignore`). Progress and leaderboard writes are server-only. Hunts can only be published through the `publishHunt` function.
+=======
+# ARQuest
+ARQuest - An adaptive AR scavenger hunt mobile application built with Flutter and Firebase.
+>>>>>>> 497b395d9c4b2e4c88dab967e2809a929ce7f4d0
