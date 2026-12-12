@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import 'screens/auth_screen.dart';
 import 'screens/home_shell.dart';
+import 'services/notification_service.dart';
 
 class ArQuestApp extends StatelessWidget {
   const ArQuestApp({super.key});
@@ -10,6 +11,7 @@ class ArQuestApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      navigatorKey: NotificationService.navKey,
       title: 'ARQuest',
       theme: ThemeData(colorSchemeSeed: Colors.teal, useMaterial3: true),
       home: StreamBuilder<User?>(

@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 import 'app.dart';
 import 'config.dart';
 import 'firebase_options.dart';
+import 'services/notification_service.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -52,5 +53,6 @@ Future<void> main() async {
   }
 
   await AppConfig.load();
+  await NotificationService.init();
   runApp(const ArQuestApp());
 }
