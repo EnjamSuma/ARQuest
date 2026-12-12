@@ -1,5 +1,16 @@
 {
-  "seed": 42,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
   "sessions": 40,
   "players": [
     {
@@ -31,12 +42,13 @@
       "dropout": 0.2
     }
   ],
-  "results": [
+  "meanResults": [
     {
       "policy": "fixed-quest",
       "player": "fast",
       "completionPct": 100,
-      "frustrationPerSession": 0.18,
+      "completionSd": 0,
+      "frustrationPerSession": 0.21,
       "replayability": 0.28,
       "failureRatePct": 0,
       "finalDifficulty": 3
@@ -45,7 +57,8 @@
       "policy": "static",
       "player": "fast",
       "completionPct": 100,
-      "frustrationPerSession": 0.18,
+      "completionSd": 0,
+      "frustrationPerSession": 0.21,
       "replayability": 1,
       "failureRatePct": 0,
       "finalDifficulty": 3
@@ -54,7 +67,8 @@
       "policy": "adaptive",
       "player": "fast",
       "completionPct": 100,
-      "frustrationPerSession": 0.18,
+      "completionSd": 0,
+      "frustrationPerSession": 0.22,
       "replayability": 1,
       "failureRatePct": 0,
       "finalDifficulty": 5
@@ -63,7 +77,8 @@
       "policy": "adaptive-speed",
       "player": "fast",
       "completionPct": 100,
-      "frustrationPerSession": 0.18,
+      "completionSd": 0,
+      "frustrationPerSession": 0.22,
       "replayability": 1,
       "failureRatePct": 0,
       "finalDifficulty": 5
@@ -72,7 +87,8 @@
       "policy": "fixed-quest",
       "player": "average",
       "completionPct": 100,
-      "frustrationPerSession": 0.43,
+      "completionSd": 0,
+      "frustrationPerSession": 0.34,
       "replayability": 0.28,
       "failureRatePct": 0,
       "finalDifficulty": 3
@@ -80,35 +96,39 @@
     {
       "policy": "static",
       "player": "average",
-      "completionPct": 97.5,
-      "frustrationPerSession": 0.43,
+      "completionPct": 96.5,
+      "completionSd": 2,
+      "frustrationPerSession": 0.38,
       "replayability": 1,
-      "failureRatePct": 2.5,
+      "failureRatePct": 3.5,
       "finalDifficulty": 3
     },
     {
       "policy": "adaptive",
       "player": "average",
-      "completionPct": 97.5,
-      "frustrationPerSession": 0.43,
+      "completionPct": 96.5,
+      "completionSd": 2,
+      "frustrationPerSession": 0.38,
       "replayability": 1,
-      "failureRatePct": 2.5,
+      "failureRatePct": 3.5,
       "finalDifficulty": 5
     },
     {
       "policy": "adaptive-speed",
       "player": "average",
-      "completionPct": 97.5,
-      "frustrationPerSession": 0.43,
+      "completionPct": 96.5,
+      "completionSd": 2,
+      "frustrationPerSession": 0.38,
       "replayability": 1,
-      "failureRatePct": 2.5,
+      "failureRatePct": 3.5,
       "finalDifficulty": 5
     },
     {
       "policy": "fixed-quest",
       "player": "struggling",
       "completionPct": 47.5,
-      "frustrationPerSession": 1.85,
+      "completionSd": 0,
+      "frustrationPerSession": 1.92,
       "replayability": 0.28,
       "failureRatePct": 52.5,
       "finalDifficulty": 3
@@ -116,44 +136,49 @@
     {
       "policy": "static",
       "player": "struggling",
-      "completionPct": 55,
-      "frustrationPerSession": 1.6,
+      "completionPct": 52.25,
+      "completionSd": 4.67,
+      "frustrationPerSession": 1.76,
       "replayability": 1,
-      "failureRatePct": 45,
+      "failureRatePct": 47.75,
       "finalDifficulty": 3
     },
     {
       "policy": "adaptive",
       "player": "struggling",
-      "completionPct": 56.8,
-      "frustrationPerSession": 1.46,
-      "replayability": 1,
-      "failureRatePct": 47.5,
-      "finalDifficulty": 1
+      "completionPct": 60.37,
+      "completionSd": 6.19,
+      "frustrationPerSession": 1.55,
+      "replayability": 0.99,
+      "failureRatePct": 48,
+      "finalDifficulty": 1.2
     },
     {
       "policy": "adaptive-speed",
       "player": "struggling",
-      "completionPct": 60,
-      "frustrationPerSession": 1.4,
-      "replayability": 1,
-      "failureRatePct": 47.5,
+      "completionPct": 60.19,
+      "completionSd": 4.93,
+      "frustrationPerSession": 1.55,
+      "replayability": 0.99,
+      "failureRatePct": 48,
       "finalDifficulty": 1
     },
     {
       "policy": "fixed-quest",
       "player": "noisy-gps",
-      "completionPct": 72.5,
-      "frustrationPerSession": 4.33,
+      "completionPct": 75,
+      "completionSd": 7.83,
+      "frustrationPerSession": 4.14,
       "replayability": 0.28,
-      "failureRatePct": 27.5,
+      "failureRatePct": 25,
       "finalDifficulty": 3
     },
     {
       "policy": "static",
       "player": "noisy-gps",
       "completionPct": 72.5,
-      "frustrationPerSession": 4.33,
+      "completionSd": 7.5,
+      "frustrationPerSession": 4.18,
       "replayability": 1,
       "failureRatePct": 27.5,
       "finalDifficulty": 3
@@ -161,17 +186,19 @@
     {
       "policy": "adaptive",
       "player": "noisy-gps",
-      "completionPct": 70.6,
-      "frustrationPerSession": 4.35,
-      "replayability": 0.97,
-      "failureRatePct": 40,
+      "completionPct": 76.07,
+      "completionSd": 8.32,
+      "frustrationPerSession": 3.99,
+      "replayability": 0.98,
+      "failureRatePct": 37.25,
       "finalDifficulty": 1
     },
     {
       "policy": "adaptive-speed",
       "player": "noisy-gps",
       "completionPct": 72.5,
-      "frustrationPerSession": 4.33,
+      "completionSd": 7.5,
+      "frustrationPerSession": 4.18,
       "replayability": 1,
       "failureRatePct": 27.5,
       "finalDifficulty": 5
