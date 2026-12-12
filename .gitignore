@@ -139,3 +139,7 @@ ui-debug.log
 **/GoogleService-Info.plist
 serviceAccount*.json
 .env
+
+emulator-data/
+node_modules/
+*-debug.log

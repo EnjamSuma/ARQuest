@@ -94,34 +94,49 @@ exports.publishHunt = onCall(async (req) => {
   return { published: true };
 });
 
-// Featured AI Logic + Master's feature entry point: bounded generation, validated, saved as a private draft.
+// Featured AI Logic + Master's feature: bounded generation that also uses gameplay history
+// (completion pace, abandoned hunts, preferred theme), validated, saved as a private draft.
 exports.generateQuest = onCall(async (req) => {
   const uid = uidOf(req);
   const { templateId = 'mixed', lat, lng, radiusMeters = 800, difficulty = 2, clueCount = 4 } = req.data || {};
   if (![lat, lng].every((n) => typeof n === 'number') || radiusMeters < 100 || radiusMeters > 3000 || clueCount < 2 || clueCount > 8 || difficulty < 1 || difficulty > 5) {
     throw new HttpsError('invalid-argument', 'Invalid generator inputs.');
   }
-  const [poiSnap, zoneSnap, histSnap] = await Promise.all([
+  const [poiSnap, zoneSnap, histSnap, activeSnap, pastReqSnap] = await Promise.all([
     db.collection('poi').get(), db.collection('prohibitedZones').get(),
     db.collection('progress').where('uid', '==', uid).where('status', '==', 'complete').limit(20).get(),
+    db.collection('progress').where('uid', '==', uid).where('status', '==', 'active').limit(20).get(),
+    db.collection('generatedQuests').where('requestUid', '==', uid).limit(30).get(),
   ]);
   const pois = poiSnap.docs.map((d) => ({ id: d.id, ...d.data() }));
   const zones = zoneSnap.docs.map((d) => d.data());
+
+  // Gameplay history signals
   let avg = null;
   if (!histSnap.empty) {
     const per = histSnap.docs.map((d) => { const p = d.data(); return (p.completedAt.toMillis() - p.startedAt.toMillis()) / 1000 / Math.max(1, p.completedClueIds.length); });
     avg = per.reduce((a, b) => a + b, 0) / per.length;
   }
-  const adapted = adaptDifficulty(difficulty, { avgSecondsPerClue: avg });
-  const result = generateQuest({ templateId, center: { lat, lng }, radiusMeters, difficulty: adapted, clueCount, seed: Date.now() % 2147483647 }, pois, zones);
-  await db.collection('generatedQuests').add({ requestUid: uid, templateId, inputs: { lat, lng, radiusMeters, difficulty, clueCount, adapted }, ok: result.ok, reason: result.reason || null, validatorReport: result.report || null, createdAt: FieldValue.serverTimestamp() });
+  const completed = histSnap.size, abandoned = activeSnap.size;   // proxy: an unfinished (active) hunt counts as abandoned
+  const abandonRate = completed + abandoned ? abandoned / (completed + abandoned) : 0;
+  const themeCounts = {};
+  pastReqSnap.docs.forEach((d) => { const t = d.data().templateId; if (t) themeCounts[t] = (themeCounts[t] || 0) + 1; });
+  const preferredTheme = Object.entries(themeCounts).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+
+  let adapted = adaptDifficulty(difficulty, { avgSecondsPerClue: avg });
+  if (abandonRate > 0.5) adapted = Math.max(1, adapted - 1);       // many abandoned hunts: ease off
+  const usedTemplate = templateId === 'mixed' && preferredTheme ? preferredTheme : templateId;  // history picks the theme only when the player left it on 'mixed'
+  const history = { completed, abandoned, abandonRate, avgSecondsPerClue: avg, preferredTheme };
+
+  const result = generateQuest({ templateId: usedTemplate, center: { lat, lng }, radiusMeters, difficulty: adapted, clueCount, seed: Date.now() % 2147483647 }, pois, zones);
+  await db.collection('generatedQuests').add({ requestUid: uid, templateId: usedTemplate, inputs: { lat, lng, radiusMeters, difficulty, clueCount, adapted, history }, ok: result.ok, reason: result.reason || null, validatorReport: result.report || null, createdAt: FieldValue.serverTimestamp() });
   if (!result.ok) return { ok: false, reason: result.reason, available: result.available ?? null };
 
   const q = result.quest;
   const huntRef = db.collection('hunts').doc();
   const batch = db.batch();
-  batch.set(huntRef, { ownerUid: uid, title: `Generated ${templateId} quest`, description: 'Generated from bounded templates and validated.', difficulty: adapted, status: 'draft', centerLat: lat, centerLng: lng, radiusMeters, clueCount: q.clues.length, source: 'generated', templateId, createdAt: FieldValue.serverTimestamp(), updatedAt: FieldValue.serverTimestamp() });
+  batch.set(huntRef, { ownerUid: uid, title: `Generated ${usedTemplate} quest`, description: 'Generated from bounded templates and validated.', difficulty: adapted, status: 'draft', centerLat: lat, centerLng: lng, radiusMeters, clueCount: q.clues.length, source: 'generated', templateId: usedTemplate, createdAt: FieldValue.serverTimestamp(), updatedAt: FieldValue.serverTimestamp() });
   q.clues.forEach((c) => batch.set(huntRef.collection('clues').doc(), { order: c.order, text: c.text, targetType: c.targetType, lat: c.lat, lng: c.lng, radiusMeters: c.radiusMeters, hint: c.hint }));
   await batch.commit();
-  return { ok: true, huntId: huntRef.id, report: result.report, adaptedDifficulty: adapted };
+  return { ok: true, huntId: huntRef.id, report: result.report, adaptedDifficulty: adapted, history };
 });
