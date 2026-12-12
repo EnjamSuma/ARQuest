@@ -12,17 +12,45 @@ import 'firebase_options.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+
   const useEmulator = bool.fromEnvironment('USE_EMULATOR');
-const emuHost = String.fromEnvironment('EMU_HOST', defaultValue: '10.0.2.2');
-if (useEmulator) {
-  FirebaseAuth.instance.useAuthEmulator(emuHost, 9099);
-  FirebaseFirestore.instance.useFirestoreEmulator(emuHost, 8080);
-  FirebaseFunctions.instance.useFunctionsEmulator(emuHost, 5001);
-}
-  if (!kIsWeb) {
-    FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterFatalError;
+  const emuHost = String.fromEnvironment(
+    'EMU_HOST',
+    defaultValue: '10.0.2.2',
+  );
+
+  debugPrint('USE_EMULATOR: $useEmulator');
+  debugPrint('EMU_HOST: $emuHost');
+
+  if (useEmulator) {
+    await FirebaseAuth.instance.useAuthEmulator(
+      emuHost,
+      9099,
+      automaticHostMapping: false,
+    );
+
+    FirebaseFirestore.instance.useFirestoreEmulator(
+      emuHost,
+      8080,
+      automaticHostMapping: false,
+    );
+
+    FirebaseFunctions.instance.useFunctionsEmulator(
+      emuHost,
+      5001,
+      automaticHostMapping: false,
+    );
   }
+
+  if (!kIsWeb) {
+    FlutterError.onError =
+        FirebaseCrashlytics.instance.recordFlutterFatalError;
+  }
+
   await AppConfig.load();
   runApp(const ArQuestApp());
 }

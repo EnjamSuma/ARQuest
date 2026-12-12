@@ -1,5 +1,8 @@
 import 'package:cloud_functions/cloud_functions.dart';
+import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_crashlytics/firebase_crashlytics.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
@@ -17,6 +20,9 @@ class HuntDetailScreen extends StatelessWidget {
     final uid = FirebaseAuth.instance.currentUser!.uid;
     try {
       await _svc.startHunt(uid, h.id);
+      FirebaseAnalytics.instance
+          .logEvent(name: 'hunt_started', parameters: {'hunt_id': h.id, 'difficulty': h.difficulty})
+          .catchError((_) {});
       if (context.mounted) Navigator.push(context, MaterialPageRoute(builder: (_) => ActiveHuntScreen(hunt: h)));
     } catch (e) {
       if (context.mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Could not start the hunt. Check your connection.')));
@@ -36,7 +42,17 @@ class HuntDetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final uid = FirebaseAuth.instance.currentUser!.uid;
     return Scaffold(
-      appBar: AppBar(title: const Text('Hunt')),
+      appBar: AppBar(
+        title: const Text('Hunt'),
+        actions: [
+          if (kDebugMode)
+            IconButton(
+              icon: const Icon(Icons.bug_report),
+              tooltip: 'Test crash (debug only)',
+              onPressed: () => FirebaseCrashlytics.instance.crash(),
+            ),
+        ],
+      ),
       body: StreamBuilder<Hunt?>(
         stream: _svc.hunt(huntId),
         builder: (context, snap) {

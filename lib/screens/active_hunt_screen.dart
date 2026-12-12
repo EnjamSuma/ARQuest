@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:cloud_functions/cloud_functions.dart';
+import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:geolocator/geolocator.dart';
@@ -62,7 +63,13 @@ class _ActiveHuntScreenState extends State<ActiveHuntScreen> {
       final r = await CompletionService().complete(
           huntId: widget.hunt.id, clueId: clue.id, lat: _pos!.latitude, lng: _pos!.longitude, accuracy: _pos!.accuracy, method: method);
       if (!mounted) return;
+      FirebaseAnalytics.instance
+          .logEvent(name: 'clue_completed', parameters: {'hunt_id': widget.hunt.id, 'method': method})
+          .catchError((_) {});
       if (r.huntComplete) {
+        FirebaseAnalytics.instance
+            .logEvent(name: 'hunt_completed', parameters: {'hunt_id': widget.hunt.id, 'score': r.score})
+            .catchError((_) {});
         Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => HuntCompleteScreen(hunt: widget.hunt)));
       } else {
         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Clue found! Score ${r.score}')));
