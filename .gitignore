@@ -143,3 +143,4 @@ serviceAccount*.json
 emulator-data/
 node_modules/
 *-debug.log
+.DS_Store
