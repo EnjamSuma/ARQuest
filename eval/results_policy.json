@@ -1,4 +1,5 @@
 {
+  "syntheticOnly": true,
   "seeds": [
     1,
     2,
@@ -12,6 +13,7 @@
     10
   ],
   "sessions": 40,
+  "totalSimulatedSessions": 8000,
   "players": [
     {
       "name": "fast",
@@ -51,7 +53,9 @@
       "frustrationPerSession": 0.21,
       "replayability": 0.28,
       "failureRatePct": 0,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "static",
@@ -61,7 +65,9 @@
       "frustrationPerSession": 0.21,
       "replayability": 1,
       "failureRatePct": 0,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive",
@@ -71,7 +77,9 @@
       "frustrationPerSession": 0.22,
       "replayability": 1,
       "failureRatePct": 0,
-      "finalDifficulty": 5
+      "finalDifficulty": 5,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive-speed",
@@ -81,7 +89,21 @@
       "frustrationPerSession": 0.22,
       "replayability": 1,
       "failureRatePct": 0,
-      "finalDifficulty": 5
+      "finalDifficulty": 5,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
+    },
+    {
+      "policy": "gps-aware-production",
+      "player": "fast",
+      "completionPct": 100,
+      "completionSd": 0,
+      "frustrationPerSession": 0.22,
+      "replayability": 1,
+      "failureRatePct": 0,
+      "finalDifficulty": 3.9,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "fixed-quest",
@@ -91,7 +113,9 @@
       "frustrationPerSession": 0.34,
       "replayability": 0.28,
       "failureRatePct": 0,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "static",
@@ -101,7 +125,9 @@
       "frustrationPerSession": 0.38,
       "replayability": 1,
       "failureRatePct": 3.5,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive",
@@ -111,7 +137,9 @@
       "frustrationPerSession": 0.38,
       "replayability": 1,
       "failureRatePct": 3.5,
-      "finalDifficulty": 5
+      "finalDifficulty": 5,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive-speed",
@@ -121,7 +149,21 @@
       "frustrationPerSession": 0.38,
       "replayability": 1,
       "failureRatePct": 3.5,
-      "finalDifficulty": 5
+      "finalDifficulty": 5,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
+    },
+    {
+      "policy": "gps-aware-production",
+      "player": "average",
+      "completionPct": 96.5,
+      "completionSd": 2,
+      "frustrationPerSession": 0.38,
+      "replayability": 1,
+      "failureRatePct": 3.5,
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "fixed-quest",
@@ -131,7 +173,9 @@
       "frustrationPerSession": 1.92,
       "replayability": 0.28,
       "failureRatePct": 52.5,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "static",
@@ -141,7 +185,9 @@
       "frustrationPerSession": 1.76,
       "replayability": 1,
       "failureRatePct": 47.75,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive",
@@ -151,7 +197,9 @@
       "frustrationPerSession": 1.55,
       "replayability": 0.99,
       "failureRatePct": 48,
-      "finalDifficulty": 1.2
+      "finalDifficulty": 1.2,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive-speed",
@@ -161,7 +209,21 @@
       "frustrationPerSession": 1.55,
       "replayability": 0.99,
       "failureRatePct": 48,
-      "finalDifficulty": 1
+      "finalDifficulty": 1,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
+    },
+    {
+      "policy": "gps-aware-production",
+      "player": "struggling",
+      "completionPct": 52.13,
+      "completionSd": 5,
+      "frustrationPerSession": 1.77,
+      "replayability": 1,
+      "failureRatePct": 48,
+      "finalDifficulty": 2.6,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "fixed-quest",
@@ -171,7 +233,9 @@
       "frustrationPerSession": 4.14,
       "replayability": 0.28,
       "failureRatePct": 25,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "static",
@@ -181,7 +245,9 @@
       "frustrationPerSession": 4.18,
       "replayability": 1,
       "failureRatePct": 27.5,
-      "finalDifficulty": 3
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive",
@@ -191,7 +257,9 @@
       "frustrationPerSession": 3.99,
       "replayability": 0.98,
       "failureRatePct": 37.25,
-      "finalDifficulty": 1
+      "finalDifficulty": 1,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
     },
     {
       "policy": "adaptive-speed",
@@ -201,7 +269,68 @@
       "frustrationPerSession": 4.18,
       "replayability": 1,
       "failureRatePct": 27.5,
-      "finalDifficulty": 5
+      "finalDifficulty": 5,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
+    },
+    {
+      "policy": "gps-aware-production",
+      "player": "noisy-gps",
+      "completionPct": 72.5,
+      "completionSd": 7.5,
+      "frustrationPerSession": 4.18,
+      "replayability": 1,
+      "failureRatePct": 27.5,
+      "finalDifficulty": 3,
+      "gpsPaused": 0,
+      "prohibitedViolations": 0
+    }
+  ],
+  "recoveryResults": [
+    {
+      "phase": "Reliable GPS - fast player",
+      "gpsAccuracy": 5,
+      "requestedDifficulty": 3,
+      "actualDifficulty": 4,
+      "expectedDifficulty": 4,
+      "generationAllowed": true,
+      "passed": true
+    },
+    {
+      "phase": "Moderate GPS noise",
+      "gpsAccuracy": 25,
+      "requestedDifficulty": 3,
+      "actualDifficulty": 3,
+      "expectedDifficulty": 3,
+      "generationAllowed": true,
+      "passed": true
+    },
+    {
+      "phase": "Severe GPS noise",
+      "gpsAccuracy": 45,
+      "requestedDifficulty": 3,
+      "actualDifficulty": 3,
+      "expectedDifficulty": 3,
+      "generationAllowed": false,
+      "passed": true
+    },
+    {
+      "phase": "GPS recovered",
+      "gpsAccuracy": 5,
+      "requestedDifficulty": 3,
+      "actualDifficulty": 4,
+      "expectedDifficulty": 4,
+      "generationAllowed": true,
+      "passed": true
+    },
+    {
+      "phase": "Reliable GPS - struggling player",
+      "gpsAccuracy": 5,
+      "requestedDifficulty": 3,
+      "actualDifficulty": 2,
+      "expectedDifficulty": 2,
+      "generationAllowed": true,
+      "passed": true
     }
   ]
 }
