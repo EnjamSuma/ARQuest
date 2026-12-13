@@ -8,13 +8,22 @@
     "validationFailedPct": 0,
     "solvablePctOfAttempted": 100,
     "prohibitedViolations": 0,
-    "meanNovelty": 0.601
+    "meanNovelty": 0.601,
+    "meanValidQuestReplayability": 0.796
   },
   "baseline": {
     "solvablePctOfAllRuns": 15.5,
     "producedPct": 80,
     "prohibitedViolations": 15,
-    "meanNovelty": 0.906
+    "meanNovelty": 0.906,
+    "meanValidQuestReplayability": 1
+  },
+  "fixedTemplateBaseline": {
+    "solvablePctOfAllRuns": 10,
+    "producedPct": 80,
+    "prohibitedViolations": 0,
+    "meanNovelty": 0,
+    "meanValidQuestReplayability": 0.1
   },
   "failureCases": [
     {
