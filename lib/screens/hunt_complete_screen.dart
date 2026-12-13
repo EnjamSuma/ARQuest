@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../models/hunt.dart';
 import '../services/hunt_service.dart';
 import 'leaderboard_screen.dart';
+import 'photo_capture_screen.dart';
 
 class HuntCompleteScreen extends StatelessWidget {
   HuntCompleteScreen({super.key, required this.hunt});
@@ -26,11 +27,32 @@ class HuntCompleteScreen extends StatelessWidget {
               Text('${p?['score'] ?? '-'}', style: Theme.of(context).textTheme.displayMedium),
               const Text('points'),
               const Spacer(),
-              // TODO(F6): AR photo capture with overlays goes here.
-              SizedBox(width: double.infinity, child: FilledButton(
-                onPressed: () => Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => LeaderboardScreen(huntId: hunt.id))),
-                child: const Text('View leaderboard'))),
-              TextButton(onPressed: () => Navigator.popUntil(context, (r) => r.isFirst), child: const Text('Back to Discover')),
+              SizedBox(
+                width: double.infinity,
+                child: OutlinedButton.icon(
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => PhotoCaptureScreen(hunt: hunt)),
+                  ),
+                  icon: const Icon(Icons.photo_camera),
+                  label: const Text('Take AR photo'),
+                ),
+              ),
+              const SizedBox(height: 8),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: () => Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(builder: (_) => LeaderboardScreen(huntId: hunt.id)),
+                  ),
+                  child: const Text('View leaderboard'),
+                ),
+              ),
+              TextButton(
+                onPressed: () => Navigator.popUntil(context, (r) => r.isFirst),
+                child: const Text('Back to Discover'),
+              ),
             ]),
           );
         },
